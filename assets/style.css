@@ -227,7 +227,7 @@ table.compare-table {
   width: 100%;
   border-collapse: collapse;
   margin: 18px 0;
-  font-size: 15px;
+  font-size: 16px;
 }
 
 table.compare-table th,
@@ -245,19 +245,36 @@ table.compare-table th {
 .cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 10px 0 18px;
+  gap: 10px;
+  margin: 14px 0 22px;
 }
 
+/* 터치 타깃: 최소 44px 높이(WCAG 2.5.5 AAA / KWCAG 6.1.3), 5060 오터치 방지 */
 .cta-btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 14px 22px;
   background: var(--accent);
   color: #ffffff !important;
-  font-weight: 600;
-  padding: 10px 16px;
+  font-weight: 700;
   border-radius: 8px;
   text-decoration: none !important;
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.cta-btn:hover,
+.cta-btn:focus-visible {
+  filter: brightness(0.92);
+  text-decoration: none !important;
+}
+
+.cta-btn:focus-visible {
+  outline: 3px solid #1c1917;
+  outline-offset: 2px;
 }
 
 .cta-btn.secondary {
@@ -295,6 +312,20 @@ table.compare-table th {
   color: var(--muted);
 }
 
+/* 대가성 안내 — 본문 최상단(제목 바로 아래). 본문(17px)보다 크게·굵게, 테두리로 구분 */
+.disclosure-top {
+  background: var(--warn-bg);
+  border: 2px solid #b45309;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 6px 0 22px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #7c2d12;
+}
+
+/* 글 끝 재고지·출처 확인일 */
 .disclosure {
   background: var(--warn-bg);
   border: 1px solid var(--warn-border);
@@ -324,6 +355,14 @@ footer.site-footer {
 }
 
 @media (max-width: 640px) {
+  /* 버튼을 세로로 쌓아 오터치·오클릭 방지 */
+  .cta-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cta-btn {
+    width: 100%;
+  }
   .post-card {
     grid-template-columns: 1fr;
   }
