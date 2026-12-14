@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hoowoo789-hue.github.io/sitemap.xml
