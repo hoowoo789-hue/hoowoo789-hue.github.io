@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://hoowoo789-hue.github.io/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
   <url>
     <loc>https://hoowoo789-hue.github.io/ko/</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://hoowoo789-hue.github.io/ko/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://hoowoo789-hue.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://hoowoo789-hue.github.io/en/</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://hoowoo789-hue.github.io/ko/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://hoowoo789-hue.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>
