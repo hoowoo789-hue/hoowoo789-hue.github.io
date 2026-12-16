@@ -3,10 +3,10 @@
   <channel>
     <title>트래블 스테이 노트 · Travel Stay Notes</title>
     <link>https://hoowoo789-hue.github.io/</link>
-    <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·서울·부산) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
+    <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
@@ -15,21 +15,30 @@
     </image>
 
     <item>
-      <title>2026~2027 겨울 4060 국내 온천 호캉스 숙소 BEST 4 비교</title>
-      <link>https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</link>
-      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</guid>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0900</pubDate>
-      <category>국내 온천 호캉스</category>
-      <description>울진 덕구온천리조트, 충주 수안보파크호텔, 아산 온양관광호텔, 속초 한화리조트 설악 쏘라노의 온천 수질·수온, 접근성·동선, 프라이빗 가족탕 여부를 비교했습니다. 겨울 온천 준비물 체크리스트와 FAQ 포함. (2026년 12월 15일 확인 기준)</description>
+      <title>Where to Stay in Jeju Island in Winter (2026–2027): Jeju City vs Seogwipo vs Jungmun Resort</title>
+      <link>https://hoowoo789-hue.github.io/en/jeju-winter-where-to-stay-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/jeju-winter-where-to-stay-2026.html</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Jeju Winter Stays</category>
+      <description>Jeju City, Seogwipo and Jungmun Resort compared by airport limousine 600/601 and 800 fares and travel times, taxi costs, hills and stairs, evening food, emergency hospitals, and how winter snow and wind close the 1100 road and cancel flights. Checked 16 December 2026.</description>
     </item>
 
     <item>
-      <title>5060 겨울 삿포로 온천 료칸·호텔 BEST 4 비교 (송영버스·노천탕·엘리베이터·조식 동선)</title>
-      <link>https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html</link>
-      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
-      <category>해외 온천 · 삿포로</category>
-      <description>조잔케이 온천 료칸 3곳과 삿포로역 앞 대욕장 호텔 1곳을 무료 송영버스 출발지·시각, 노천탕 형태, 무료 전세탕, 엘리베이터·계단, 조식 방식, 인근 편의점 동선 기준으로 비교했습니다. (2026년 12월 15일 확인 기준)</description>
+      <title>5060 겨울 후쿠오카 유후인·벳푸 온천 료칸·호텔 BEST 4 비교 (송영·전세탕·엘리베이터·가이세키)</title>
+      <link>https://hoowoo789-hue.github.io/ko/fukuoka-yufuin-beppu-onsen-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/fukuoka-yufuin-beppu-onsen-2026.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <category>해외 온천 · 후쿠오카/유후인·벳푸</category>
+      <description>유후인 玉の湯·山のホテル 夢想園과 벳푸 杉乃井ホテル·호텔白菊을 유후인노모리(하카타 9:17·10:11·14:38, 6,130엔)와 고속버스 유후인号 동선, 무료 송영버스 시각, 전세탕과 객실 온천, 엘리베이터·단차, 가이세키 식사 방식 기준으로 비교했습니다. (2026년 12월 16일 확인 기준)</description>
+    </item>
+
+    <item>
+      <title>Where to Stay in Busan in Winter (2026–2027): Seomyeon vs Haeundae vs Gwangalli vs Nampo</title>
+      <link>https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0900</pubDate>
+      <category>Busan Winter Guide</category>
+      <description>Seomyeon, Haeundae, Gwangalli, Nampo and Busan Station compared by airport transit, winter light festivals and drone shows, and where each area falls short. Details checked 15 December 2026.</description>
     </item>
 
     <item>
@@ -42,12 +51,21 @@
     </item>
 
     <item>
-      <title>Where to Stay in Busan in Winter (2026–2027): Seomyeon vs Haeundae vs Gwangalli vs Nampo</title>
-      <link>https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html</link>
-      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0900</pubDate>
-      <category>Busan Winter Guide</category>
-      <description>Seomyeon, Haeundae, Gwangalli, Nampo and Busan Station compared by airport transit, winter light festivals and drone shows, and where each area falls short. Details checked 15 December 2026.</description>
+      <title>5060 겨울 삿포로 온천 료칸·호텔 BEST 4 비교 (송영버스·노천탕·엘리베이터·조식 동선)</title>
+      <link>https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
+      <category>해외 온천 · 삿포로</category>
+      <description>조잔케이 온천 료칸 3곳과 삿포로역 앞 대욕장 호텔 1곳을 무료 송영버스 출발지·시각, 노천탕 형태, 무료 전세탕, 엘리베이터·계단, 조식 방식, 인근 편의점 동선 기준으로 비교했습니다. (2026년 12월 15일 확인 기준)</description>
+    </item>
+
+    <item>
+      <title>2026~2027 겨울 4060 국내 온천 호캉스 숙소 BEST 4 비교</title>
+      <link>https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 +0900</pubDate>
+      <category>국내 온천 호캉스</category>
+      <description>울진 덕구온천리조트, 충주 수안보파크호텔, 아산 온양관광호텔, 속초 한화리조트 설악 쏘라노의 온천 수질·수온, 접근성·동선, 프라이빗 가족탕 여부를 비교했습니다. 겨울 온천 준비물 체크리스트와 FAQ 포함. (2026년 12월 15일 확인 기준)</description>
     </item>
   </channel>
 </rss>
