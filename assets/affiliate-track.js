@@ -1,6 +1,8 @@
-/* 제휴 링크 클릭 추적 (GA4: affiliate_click)
- * a[rel*="sponsored"] 클릭 시 아고다·트립닷컴·쿠팡 등 파트너, 링크 URL, 페이지 경로를 전송한다.
- * 모든 페이지에서 공통으로 사용: <script src="/assets/affiliate-track.js" defer></script>
+/* 블로그 공통 스크립트 (모든 페이지: <script src="/assets/affiliate-track.js" defer></script>)
+ * 1) 제휴 링크 클릭 추적 (GA4: affiliate_click)
+ *    a[rel*="sponsored"] 클릭 시 아고다·트립닷컴·쿠팡 등 파트너, 링크 URL, 페이지 경로를 전송한다.
+ * 2) '글자 크게 보기' 토글 (5060 가독성)
+ *    header .nav-links 안의 [data-font-toggle] 버튼 → <html class="large-font"> + localStorage 유지.
  */
 (function () {
   'use strict';
@@ -50,4 +52,57 @@
   document.addEventListener('auxclick', function (event) {
     track(findSponsored(event));
   }, true);
+})();
+
+/* 글자 크게 보기 토글 — 선택은 localStorage('tsn-font-size')에 남고,
+ * <head>의 짧은 인라인 스크립트가 첫 페인트 전에 같은 클래스를 이미 붙인다.
+ */
+(function () {
+  'use strict';
+
+  var KEY = 'tsn-font-size';
+  var root = document.documentElement;
+
+  function isLarge() {
+    return root.classList.contains('large-font');
+  }
+
+  function sync() {
+    var large = isLarge();
+    var buttons = document.querySelectorAll('[data-font-toggle]');
+    for (var i = 0; i < buttons.length; i++) {
+      var btn = buttons[i];
+      var label = large
+        ? (btn.getAttribute('data-label-on') || '글자 보통 A-')
+        : (btn.getAttribute('data-label-off') || '글자 크게 A+');
+      btn.setAttribute('aria-pressed', large ? 'true' : 'false');
+      if (btn.textContent !== label) btn.textContent = label;
+    }
+  }
+
+  function setLarge(large) {
+    root.classList.toggle('large-font', large);
+    try {
+      if (large) window.localStorage.setItem(KEY, 'large');
+      else window.localStorage.removeItem(KEY);
+    } catch (e) {
+      /* 저장이 막힌 환경(사생활 보호 모드 등)에서는 이번 방문에만 적용 */
+    }
+    sync();
+  }
+
+  function onClick(event) {
+    var node = event.target;
+    while (node && node !== document) {
+      if (node.nodeType === 1 && node.hasAttribute && node.hasAttribute('data-font-toggle')) {
+        event.preventDefault();
+        setLarge(!isLarge());
+        return;
+      }
+      node = node.parentNode;
+    }
+  }
+
+  document.addEventListener('click', onClick);
+  sync();
 })();

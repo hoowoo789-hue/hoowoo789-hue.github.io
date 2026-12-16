@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="트래블 스테이 노트 Travel Stay Notes">
+  <title>트래블 스테이 노트 · Travel Stay Notes</title>
+  <rect width="64" height="64" rx="14" fill="#0f766e"/>
+  <path d="M32 12.5 53.6 30.7a2.8 2.8 0 0 1-1.8 4.9H12.2a2.8 2.8 0 0 1-1.8-4.9Z" fill="#ffffff"/>
+  <rect x="17" y="35" width="30" height="16.5" rx="4.5" fill="#ffffff"/>
+  <path d="M23.5 43.2c2.1-2.9 4.2-2.9 6.3 0s4.2 2.9 6.3 0 4.2-2.9 5.9-.2" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
