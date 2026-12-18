@@ -1,6 +1,6 @@
 # 트래블 스테이 노트 (Travel Stay Notes)
 
-> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
+> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·서울·부산·제주·경주·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
 
 - 사이트: https://hoowoo789-hue.github.io/
 - 운영: 트래블 스테이 노트 편집팀
@@ -14,6 +14,8 @@
 
 ## 발행된 가이드
 
+- [5060 겨울 오키나와, 계단 적은 리조트·온천 숙소 네 곳](https://hoowoo789-hue.github.io/ko/okinawa-winter-onsen-resort-2026.html): 류큐온천 세나가시마 호텔(공항 차 15분, 龍神の湯 6:00~24:00, 유니버설 룸)·호텔 몬트레 오키나와 스파&리조트(온나손, 339실, 유니버설 룸 331호, 실내풀, 블루리프 1일 패스 1,500엔)·오리온 호텔 모토부 리조트&스파(238실, 유니버설 룸 2실, 美ら海の湯 6:00~10:00·15:00~24:00, 오션윙 1박 1,650엔)·르네상스 리조트 오키나와(377실, 야마다 온천은 클럽·스위트·Club Savvy 전용)를 비교. 겨울 나하 평년 기온 12월 19.0도·1월 17.3도·2월 17.5도, 평균 풍속 5.2~5.3m/s, 자마미 혹등고래 2027-01-08~03-28 안내 포함.
+- [Where to Stay in Gyeongju in Winter (2026–2027): Bomun Lake or Hwangridan-gil](https://hoowoo789-hue.github.io/en/gyeongju-winter-where-to-stay-2026.html): Bomun Lake, Hwangridan-gil and the KTX station area compared by KTX Gyeongju Station buses 50/51/60/61/70 (1,450 won card) and 700/710, taxi fares (17,000–21,000 won to old town), ondol heating and hanok stairs, winter night hours (Wolji Pond until 22:00 last 21:30, Cheomseongdae 21:00, Woljeonggyo 22:00), Dongguk University and Keimyung Dongsan 24-hour ERs, and night pharmacies.
 - [5060 겨울 교토, 계단 적은 온천 료칸 네 곳](https://hoowoo789-hue.github.io/ko/kyoto-onsen-flat-ryokan-2026.html): 아라시야마 花筏(전 15실, 옥상 전망 노천탕·유료 전세탕 2,200엔/40분, 阪急 아라시야마역 도보 5분)·아라시야마 辨慶(전 9실, 전세탕 5곳·대욕장 없음·엘리베이터 없음, 석식 객실식)과 교토역 京湯元 하토야瑞鳳閣(京都駅 도보 5분, 8층 천연온천 대욕장 15:00~24:00, 유니버설룸 2실)·御宿野乃 京都七条(京都駅 도보 7분, 대욕장 15:00~翌10:00)을 비교. JR 하루카 자유석 3,060엔·지정석 3,590엔·약 80분, 리무진 2,800엔, 아라시야마 花伝抄 2026-12-01~2027-03-20 휴관 안내 포함.
 - [Where to Stay in Osaka in Winter (2026–2027): Namba, Umeda or Tennoji](https://hoowoo789-hue.github.io/en/osaka-winter-where-to-stay-2026.html): Namba, Umeda and Tennoji compared by airport express (970 yen, ~45 min), Rapi:t (1,410 yen digital), Haruka (Tennoji 1,820 yen, 33 min; Osaka Station 2,910 yen), limousine buses (Namba OCAT 1,400 yen, Umeda 1,800 yen), station walks and elevator exits (Midosuji exits 7 and 10 at Tennoji), dinner after 21:00, hospitals (Osaka Red Cross, Nippon Life, Kitano, Osaka Police), and winter illuminations (Midosuji 3 Nov–31 Dec, Hikari Renaissance 3 Nov–31 Dec, Abeno Harukas 2 Nov 2026–28 Feb 2027).
 
