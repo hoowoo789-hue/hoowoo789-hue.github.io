@@ -281,6 +281,18 @@ table.compare-table th {
   font-weight: 700;
 }
 
+.cta-note {
+  margin: 18px 0 0;
+  padding: 10px 14px;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  color: #134e4a;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
 .cta-row {
   display: flex;
   flex-wrap: wrap;
