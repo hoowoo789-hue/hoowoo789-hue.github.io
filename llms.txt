@@ -1,6 +1,6 @@
 # 트래블 스테이 노트 (Travel Stay Notes)
 
-> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·서울·부산·제주·경주·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
+> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·타이베이·서울·부산·제주·경주·강릉·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
 
 - 사이트: https://hoowoo789-hue.github.io/
 - 운영: 트래블 스테이 노트 편집팀
@@ -14,6 +14,8 @@
 
 ## 발행된 가이드
 
+- [5060 겨울 타이베이 베이터우 온천, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/taipei-beitou-onsen-hotels-2026.html): 호텔 로열 베이터우(신베이터우역 도보 1분, 50실, 엘리베이터 2대·무장애 객실 1실, 전 객실 백황천 욕조, 12층 대욕장)·라디움 가가야 타이베이(90실, 7~16층, 4층 백황 대욕장 07:00~23:00, 북투역 무료 셔틀 전날 예약)·그랜드 뷰 리조트 베이터우(66실, 전 객실 냉온 이중 온천탕, 露天風呂 07:00~23:00, 북투역 무료 셔틀 예약 불가)·스윗미 온천회관(78실, 신베이터우역 도보 3분, 무장애 객실 1실, 대중탕은 3층 이상 계단)을 비교. 공항 MRT NT$150·약 35~39분, 택시 NT$1,000~1,500·약 50분, 타이베이 겨울 평년(12월 18.2도·1월 16.4도, 비 오는 날 12~13일), 응급실 4곳(三軍總醫院北投分院·振興醫院·臺北榮民總醫院·新光醫院) 안내 포함.
+- [Where to Stay in Gangneung in Winter (2026–2027): Gyeongpo Beach, Gangneung Station or Anmok](https://hoowoo789-hue.github.io/en/gangneung-winter-where-to-stay-2026.html): Gyeongpo Beach (Skybay 538 rooms·wheelchair-accessible route to lifts, St. John's 1,091 rooms·step-free entrance and accessible rooms, Seamarq 150 rooms), Anmok and the KTX station compared by KTX-Eum fares (Seoul 27,600 won, Cheongnyangni 26,000 won), buses 202-1 and 300-1/314-1, taxi tariffs, winter wind chill (−4 to −7°C), the 2027 New Year sunrise festival and Gangneung Asan Hospital's 24-hour emergency centre.
 - [5060 겨울 오키나와, 계단 적은 리조트·온천 숙소 네 곳](https://hoowoo789-hue.github.io/ko/okinawa-winter-onsen-resort-2026.html): 류큐온천 세나가시마 호텔(공항 차 15분, 龍神の湯 6:00~24:00, 유니버설 룸)·호텔 몬트레 오키나와 스파&리조트(온나손, 339실, 유니버설 룸 331호, 실내풀, 블루리프 1일 패스 1,500엔)·오리온 호텔 모토부 리조트&스파(238실, 유니버설 룸 2실, 美ら海の湯 6:00~10:00·15:00~24:00, 오션윙 1박 1,650엔)·르네상스 리조트 오키나와(377실, 야마다 온천은 클럽·스위트·Club Savvy 전용)를 비교. 겨울 나하 평년 기온 12월 19.0도·1월 17.3도·2월 17.5도, 평균 풍속 5.2~5.3m/s, 자마미 혹등고래 2027-01-08~03-28 안내 포함.
 - [Where to Stay in Gyeongju in Winter (2026–2027): Bomun Lake or Hwangridan-gil](https://hoowoo789-hue.github.io/en/gyeongju-winter-where-to-stay-2026.html): Bomun Lake, Hwangridan-gil and the KTX station area compared by KTX Gyeongju Station buses 50/51/60/61/70 (1,450 won card) and 700/710, taxi fares (17,000–21,000 won to old town), ondol heating and hanok stairs, winter night hours (Wolji Pond until 22:00 last 21:30, Cheomseongdae 21:00, Woljeonggyo 22:00), Dongguk University and Keimyung Dongsan 24-hour ERs, and night pharmacies.
 - [5060 겨울 교토, 계단 적은 온천 료칸 네 곳](https://hoowoo789-hue.github.io/ko/kyoto-onsen-flat-ryokan-2026.html): 아라시야마 花筏(전 15실, 옥상 전망 노천탕·유료 전세탕 2,200엔/40분, 阪急 아라시야마역 도보 5분)·아라시야마 辨慶(전 9실, 전세탕 5곳·대욕장 없음·엘리베이터 없음, 석식 객실식)과 교토역 京湯元 하토야瑞鳳閣(京都駅 도보 5분, 8층 천연온천 대욕장 15:00~24:00, 유니버설룸 2실)·御宿野乃 京都七条(京都駅 도보 7분, 대욕장 15:00~翌10:00)을 비교. JR 하루카 자유석 3,060엔·지정석 3,590엔·약 80분, 리무진 2,800엔, 아라시야마 花伝抄 2026-12-01~2027-03-20 휴관 안내 포함.
@@ -34,5 +36,5 @@
 
 ## 인용 시 참고
 
-- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 18일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 18일 확인 기준"을 함께 표기해 주세요.
+- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 19일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 19일 확인 기준"을 함께 표기해 주세요.
 - 영문 가이드의 요금 표기는 원화(₩)와 엔화(¥) 기준입니다.
