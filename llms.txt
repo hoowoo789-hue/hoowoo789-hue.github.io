@@ -1,10 +1,10 @@
 # 트래블 스테이 노트 (Travel Stay Notes)
 
-> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·타이베이·서울·부산·제주·경주·강릉·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
+> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·타이베이·가고시마·기리시마·서울·부산·제주·경주·강릉·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
 
 - 사이트: https://hoowoo789-hue.github.io/
 - 운영: 트래블 스테이 노트 편집팀
-- 기준 시점: 2026년 12월 19일 확인 기준 (요금·운영 시간은 변동될 수 있음)
+- 기준 시점: 2026년 12월 20일 확인 기준 (요금·운영 시간은 변동될 수 있음)
 - 제휴 고지: 아고다·트립닷컴·쿠팡 파트너스 제휴 링크를 포함하며, 모든 글 상단에 대가성 문구를 표시합니다.
 
 ## 인덱스
@@ -14,6 +14,8 @@
 
 ## 발행된 가이드
 
+- [5060 겨울 가고시마·기리시마 온천, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/kagoshima-kirishima-onsen-hotels-2026.html): 霧島ホテル(95실, 硫黄谷庭園大浴場 14종 탕 5:00~9:00·11:00~24:00, 여성 전용 20:00~21:30, 西館은 계단, 硫黄谷 정류장 무료 셔틀)·霧島国際ホテル(188실, 2026-06-01 오픈 砂むし温泉 霧砂 투숙객 1,500엔, 6층 배리어프리 룸, 노천탕까지 21계단)·AUBEGIO 霧島観光ホテル(75실, 사쿠라지마 뷰 展望大浴場, 목욕탕까지 약 20계단)·ホテル京セラ(328실, 공항 리무진 18분·460엔, 지하 1층 대욕장)를 비교. 공항버스 丸尾 34분·870엔, JR 鹿児島中央→霧島神宮 50분·1,690엔, 이부스키 砂むし会館 砂楽 8:30~21:00·성인 1,500엔, 겨울 평년값(가고시마 1월 8.7도·霧島 溝辺 5.4도), 霧島市立医師会医療センター 24시간 응급 안내 포함.
+- [Where to Stay in Fukuoka in Winter (2026–2027): Hakata, Tenjin or Nakasu](https://hoowoo789-hue.github.io/en/fukuoka-winter-where-to-stay-2026.html): Hakata (Hotel Nikko 360 rooms·2 universal rooms, Miyako Hotel Hakata 208 rooms·Exit East 7, Oriental Hotel 221 rooms), Tenjin (Solaria Nishitetsu 160 rooms·connected to bus terminal, 1 accessible twin) and Nakasu (Hotel Okura 264 rooms·Nakasu-Kawabata exit 6 direct, The Royal Park Canvas 255 rooms) compared by airport subway (5/9/11 min, 260 yen), lift exits (Hakata central gate·West 15·West 19; Tenjin 5·6A·10·11·13A·15; Nakasu-Kawabata 4), winter wind and snow days, illuminations to 11–31 January 2027, accommodation tax and 24-hour hospitals.
 - [5060 겨울 타이베이 베이터우 온천, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/taipei-beitou-onsen-hotels-2026.html): 호텔 로열 베이터우(신베이터우역 도보 1분, 50실, 엘리베이터 2대·무장애 객실 1실, 전 객실 백황천 욕조, 12층 대욕장)·라디움 가가야 타이베이(90실, 7~16층, 4층 백황 대욕장 07:00~23:00, 북투역 무료 셔틀 전날 예약)·그랜드 뷰 리조트 베이터우(66실, 전 객실 냉온 이중 온천탕, 露天風呂 07:00~23:00, 북투역 무료 셔틀 예약 불가)·스윗미 온천회관(78실, 신베이터우역 도보 3분, 무장애 객실 1실, 대중탕은 3층 이상 계단)을 비교. 공항 MRT NT$150·약 35~39분, 택시 NT$1,000~1,500·약 50분, 타이베이 겨울 평년(12월 18.2도·1월 16.4도, 비 오는 날 12~13일), 응급실 4곳(三軍總醫院北投分院·振興醫院·臺北榮民總醫院·新光醫院) 안내 포함.
 - [Where to Stay in Gangneung in Winter (2026–2027): Gyeongpo Beach, Gangneung Station or Anmok](https://hoowoo789-hue.github.io/en/gangneung-winter-where-to-stay-2026.html): Gyeongpo Beach (Skybay 538 rooms·wheelchair-accessible route to lifts, St. John's 1,091 rooms·step-free entrance and accessible rooms, Seamarq 150 rooms), Anmok and the KTX station compared by KTX-Eum fares (Seoul 27,600 won, Cheongnyangni 26,000 won), buses 202-1 and 300-1/314-1, taxi tariffs, winter wind chill (−4 to −7°C), the 2027 New Year sunrise festival and Gangneung Asan Hospital's 24-hour emergency centre.
 - [5060 겨울 오키나와, 계단 적은 리조트·온천 숙소 네 곳](https://hoowoo789-hue.github.io/ko/okinawa-winter-onsen-resort-2026.html): 류큐온천 세나가시마 호텔(공항 차 15분, 龍神の湯 6:00~24:00, 유니버설 룸)·호텔 몬트레 오키나와 스파&리조트(온나손, 339실, 유니버설 룸 331호, 실내풀, 블루리프 1일 패스 1,500엔)·오리온 호텔 모토부 리조트&스파(238실, 유니버설 룸 2실, 美ら海の湯 6:00~10:00·15:00~24:00, 오션윙 1박 1,650엔)·르네상스 리조트 오키나와(377실, 야마다 온천은 클럽·스위트·Club Savvy 전용)를 비교. 겨울 나하 평년 기온 12월 19.0도·1월 17.3도·2월 17.5도, 평균 풍속 5.2~5.3m/s, 자마미 혹등고래 2027-01-08~03-28 안내 포함.
@@ -36,5 +38,5 @@
 
 ## 인용 시 참고
 
-- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 19일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 19일 확인 기준"을 함께 표기해 주세요.
+- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 20일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 20일 확인 기준"을 함께 표기해 주세요.
 - 영문 가이드의 요금 표기는 원화(₩)와 엔화(¥) 기준입니다.
