@@ -1,10 +1,10 @@
 # 트래블 스테이 노트 (Travel Stay Notes)
 
-> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·타이베이·가고시마·기리시마·마쓰야마·도고·도쿄·서울·부산·제주·경주·강릉·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
+> 4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·교토·오키나와·타이베이·가고시마·기리시마·마쓰야마·도고·도쿄·나고야·서울·부산·제주·경주·강릉·오사카) 숙소를 수질, 이동 동선(계단·엘리베이터·송영버스·공항버스), 조식, 프라이빗 탕, 실전 준비물 기준으로 비교합니다. 한국어(/ko/)와 영문(/en/)으로 제공합니다.
 
 - 사이트: https://hoowoo789-hue.github.io/
 - 운영: 트래블 스테이 노트 편집팀
-- 기준 시점: 2026년 12월 21일 확인 기준 (요금·운영 시간은 변동될 수 있음)
+- 기준 시점: 2026년 12월 22일 확인 기준 (요금·운영 시간은 변동될 수 있음)
 - 제휴 고지: 아고다·트립닷컴·쿠팡 파트너스 제휴 링크를 포함하며, 모든 글 상단에 대가성 문구를 표시합니다.
 
 ## 인덱스
@@ -14,6 +14,8 @@
 
 ## 발행된 가이드
 
+- [5060 겨울 오사카 우메다·난바, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/osaka-umeda-namba-winter-hotels-2026.html): 호텔 그란비아 오사카(726실, JR 오사카역 직결, 유니버설 룸 1실, 조식 4,700엔)·힐튼 오사카(562실, 배리어프리 룸 2실, 7층 실내 온수 풀·사우나 무료, 조식 5,000엔)·스위스호텔 난카이 오사카(546실, 난바역 바로 위, 배리어프리 룸 예약 문의, 11층 실내 풀, 조식 4,150엔)·카ンデオ 호텔즈 오사카 난바(496실, 최상층 스카이스파 15:00~다음 날 11:00, 조식 2,500엔)를 비교. 간사이공항 하루카 47분·2,910엔(자유석 2,380엔), 라피트 34~42분·1,670엔, 리무진 우메다 1,800엔·난바 1,400엔, 겨울 평년값(12월 8.7도·1월 6.2도), 御堂筋 일루미네이션 11/3~12/31·なんば光旅 11/13~2/14, 北野病院·住友病院·大手前病院·大阪赤十字病院 안내 포함.
+- [Where to Stay in Nagoya in Winter (2026–2027): Nagoya Station, Sakae or Kanayama](https://hoowoo789-hue.github.io/en/nagoya-winter-where-to-stay-2026.html): Nagoya Station (Nagoya JR Gate Tower Hotel 350 rooms·Universal Twin, Nagoya Marriott Associa Hotel 748 rooms·4 accessible twins), Sakae (Hilton Nagoya 460 rooms·accessible rooms·heated indoor pool·breakfast 4,500 yen) and Kanayama (Comfort Hotel Nagoya Kanayama 207 rooms·3 barrier-free rooms·free breakfast) compared by Centrair μSKY (29 min·1,430 yen to Nagoya; 25 min·1,360 yen to Kanayama), subway lift exits, winter weather normals (December 7.2°C, January 4.8°C), illuminations to February 2027 and 24-hour hospitals.
 - [5060 겨울 마쓰야마·도고 온천, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/matsuyama-dogo-onsen-hotels-2026.html): ふなや(58실, 도고온천역 도보 3분, 차량용 엘리베이터·경사로·휠체어 대여, 본관↔남관 14계단에 휠체어 리프트, 檜湯·御影湯 대욕장 5:30~9:30·11:30~24:00)·大和屋本店(90실, 도고온천 본관 바로 옆, 배리어프리 객실, 車椅子用 엘리베이터 1대, 대욕장 5:00~9:30·15:00~24:00, 입욕세 150엔)·道後館(90실, 도고온천역 도보 7분, 대욕장 5:00~9:30·14:00~24:00, 대욕장 계단에 리프트, 7층 露天風呂付 9실)·茶玻瑠(66실, 도고온천역 도보 5분, 10층 전망露天風呂 5:30~10:00·15:00~24:00, 배리어프리 객실 없음)을 비교. 마쓰야마공항 리무진 약 40분·1,200엔(IC 1,180엔), JR松山駅 市内電車 5계통 약 25분·250엔, 도고온천 3곳 요금(本館 神の湯 階下 700엔·飛鳥乃湯泉 1층 610엔·椿の湯 500엔·周湯チケット 1,440엔), 겨울 평년값(12월 8.5도·1월 6.2도), ひかりの実 2026-12-18~2027-01-17, 松山赤十字病院·愛媛大学医学部附属病院 안내 포함.
 - [Where to Stay in Tokyo in Winter (2026–2027): Shinjuku, Ueno or Ginza](https://hoowoo789-hue.github.io/en/tokyo-winter-where-to-stay-2026.html): Shinjuku (Keio Plaza Hotel Tokyo 1,452 rooms·13 universal rooms, Hotel Century Southern Tower 375 rooms·1 accessible twin), Ueno (Mitsui Garden Hotel Ueno 242 rooms·1 accessible room·2 min from JR Asakusa Exit, Hotel Resol Ueno 115 rooms) and Ginza (Mitsui Garden Hotel Ginza Premier 361 rooms·6 accessible rooms, Daiwa Roynet Hotel Ginza Premier about 270 rooms·1 accessible room) compared by Narita/Haneda access (Keisei Skyliner 41 min·2,580 yen to Ueno; N'EX to Shinjuku 80–90 min·3,330 yen; Keikyu to Higashi-ginza about 35 min), Tokyo Metro lift exits, breakfast hours, winter weather normals (December 7.7°C, January 5.4°C), illuminations (Marunouchi to 14 Feb 2027, Shinjuku Minamilumi to 14 Feb 2027) and 24-hour hospitals.
 - [5060 겨울 가고시마·기리시마 온천, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/kagoshima-kirishima-onsen-hotels-2026.html): 霧島ホテル(95실, 硫黄谷庭園大浴場 14종 탕 5:00~9:00·11:00~24:00, 여성 전용 20:00~21:30, 西館은 계단, 硫黄谷 정류장 무료 셔틀)·霧島国際ホテル(188실, 2026-06-01 오픈 砂むし温泉 霧砂 투숙객 1,500엔, 6층 배리어프리 룸, 노천탕까지 21계단)·AUBEGIO 霧島観光ホテル(75실, 사쿠라지마 뷰 展望大浴場, 목욕탕까지 약 20계단)·ホテル京セラ(328실, 공항 리무진 18분·460엔, 지하 1층 대욕장)를 비교. 공항버스 丸尾 34분·870엔, JR 鹿児島中央→霧島神宮 50분·1,690엔, 이부스키 砂むし会館 砂楽 8:30~21:00·성인 1,500엔, 겨울 평년값(가고시마 1월 8.7도·霧島 溝辺 5.4도), 霧島市立医師会医療センター 24시간 응급 안내 포함.
@@ -40,5 +42,5 @@
 
 ## 인용 시 참고
 
-- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 21일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 21일 확인 기준"을 함께 표기해 주세요.
+- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 22일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 21일 확인 기준"을 함께 표기해 주세요.
 - 영문 가이드의 요금 표기는 원화(₩)와 엔화(¥) 기준입니다.

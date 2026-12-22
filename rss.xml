@@ -6,13 +6,35 @@
     <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 07:26:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>트래블 스테이 노트 · Travel Stay Notes</title>
       <link>https://hoowoo789-hue.github.io/</link>
     </image>
+
+    <item>
+      <title>5060 겨울 오사카 우메다·난바, 부모님과 묵기 편한 숙소 네 곳 | 트래블 스테이 노트</title>
+      <link>https://hoowoo789-hue.github.io/ko/osaka-umeda-namba-winter-hotels-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/osaka-umeda-namba-winter-hotels-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0900</pubDate>
+      <category>해외 도시 · 오사카/우메다·난바</category>
+      <description>겨울 오사카 우메다·난바 숙소 네 곳을 공항 리무진과 하루카·라피트, 엘리베이터와 단차, 대욕장·수영장, 조식 시간과 요금, 겨울 일루미네이션과 응급 병원까지 5060 눈높이로 비교했어요.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/osaka-umeda-namba-winter.jpg" length="379338" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/osaka-umeda-namba-winter.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
+
+    <item>
+      <title>Where to Stay in Nagoya in Winter (2026–2027): Nagoya Station, Sakae or Kanayama</title>
+      <link>https://hoowoo789-hue.github.io/en/nagoya-winter-where-to-stay-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/nagoya-winter-where-to-stay-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Nagoya Winter Stays</category>
+      <description>Nagoya Station, Sakae and Kanayama compared for a winter stay: Centrair fares, subway lifts, accessible rooms, breakfast, illuminations and hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/nagoya-winter-station.jpg" length="330019" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/nagoya-winter-station.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
 
     <item>
       <title>5060 겨울 마쓰야마·도고 온천, 부모님과 묵기 편한 숙소 네 곳 | 트래블 스테이 노트</title>
