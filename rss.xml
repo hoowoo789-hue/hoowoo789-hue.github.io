@@ -6,13 +6,35 @@
     <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 11:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>트래블 스테이 노트 · Travel Stay Notes</title>
       <link>https://hoowoo789-hue.github.io/</link>
     </image>
+
+    <item>
+      <title>신주쿠·우에노·긴자, 부모님과 겨울 도쿄에서 계단 걱정 덜한 호텔 고르기 | 트래블 스테이 노트</title>
+      <link>https://hoowoo789-hue.github.io/ko/tokyo-winter-city-hotels-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/tokyo-winter-city-hotels-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <category>해외 도시 · 도쿄/신주쿠·우에노·긴자</category>
+      <description>겨울 도쿄 신주쿠·우에노·긴자 호텔 네 곳을 공항 리무진과 스카이라이너, 역 엘리베이터 출구, 유니버설·배리어프리 객실, 대욕장, 조식 시간과 요금, 응급 병원까지 5060 눈높이로 비교했어요.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/tokyo-winter-city-hero.jpg" length="308693" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/tokyo-winter-city-hero.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
+
+    <item>
+      <title>Where to Stay in Kyoto in Winter (2026–2027): Kyoto Station, Higashiyama or Downtown for an Easier Stay</title>
+      <link>https://hoowoo789-hue.github.io/en/kyoto-winter-where-to-stay-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/kyoto-winter-where-to-stay-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Kyoto Winter Stays</category>
+      <description>Kyoto Station, Higashiyama and downtown compared for winter: Haruka fares, subway lifts, accessible rooms, breakfast, illuminations and 24-hour hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/kyoto-winter-higashiyama-hero.jpg" length="242315" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/kyoto-winter-higashiyama-hero.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
 
     <item>
       <title>5060 겨울 오사카 우메다·난바, 부모님과 묵기 편한 숙소 네 곳 | 트래블 스테이 노트</title>
