@@ -6,13 +6,24 @@
     <description>English hotel area guides for winter travel in Korea and Asia: neighborhoods compared by airport access, station lifts, walk times, heating, breakfast and nearby hospitals.</description>
     <language>en</language>
     <copyright>© 2026 Travel Stay Notes</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/en/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>Travel Stay Notes (EN)</title>
       <link>https://hoowoo789-hue.github.io/en/</link>
     </image>
+
+    <item>
+      <title>Hiroshima in Winter (2026–2027): Station, Peace Park or Miyajima for an Easier Stay</title>
+      <link>https://hoowoo789-hue.github.io/en/hiroshima-winter-where-to-stay-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/hiroshima-winter-where-to-stay-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Hiroshima Winter Stays</category>
+      <description>Hiroshima Station, Peace Memorial Park and Miyajima compared for winter: airport limousine fares, tram lifts, accessible rooms, breakfast, Dreamination and 24-hour hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/hiroshima-winter-dome-hero.jpg" length="209170" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/hiroshima-winter-dome-hero.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
 
     <item>
       <title>Where to Stay in Kyoto in Winter (2026–2027): Kyoto Station, Higashiyama or Downtown for an Easier Stay</title>

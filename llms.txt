@@ -4,7 +4,7 @@
 
 - 사이트: https://hoowoo789-hue.github.io/
 - 운영: 트래블 스테이 노트 편집팀
-- 기준 시점: 2026년 12월 23일 확인 기준 (요금·운영 시간은 변동될 수 있음)
+- 기준 시점: 2026년 12월 24일 확인 기준 (요금·운영 시간은 변동될 수 있음)
 - 제휴 고지: 아고다·트립닷컴·쿠팡 파트너스 제휴 링크를 포함하며, 모든 글 상단에 대가성 문구를 표시합니다.
 
 ## 인덱스
@@ -14,6 +14,7 @@
 
 ## 발행된 가이드
 
+- [Hiroshima in Winter (2026–2027): Station, Peace Park or Miyajima for an Easier Stay](https://hoowoo789-hue.github.io/en/hiroshima-winter-where-to-stay-2026.html): Hiroshima Station (Hotel Granvia Hiroshima 407 rooms·Standard Universal 26 sq m and Superior Universal 36 sq m·breakfast Dish Parade 3,700 yen; Sheraton Grand Hiroshima 238 rooms·5 barrier-free rooms·breakfast Bridges 4,100 yen), Peace Memorial Park (ANA Crowne Plaza Hiroshima 402 rooms·2 accessible rooms·5-minute walk·breakfast Fruitier 3,800 yen) and Miyajima (Kinsuikan 34 rooms·Heritage Suite Roku 86 sq m wheelchair-usable·breakfast 3,960 yen). Airport limousine 45–50 min 1,500 yen, Hiroden tram flat 240 yen, JR to Miyajimaguchi 420 yen, ferry 200 yen plus 100-yen visitor tax, Itsukushima Shrine and Peace Memorial Museum winter hours, Hiroshima Dreamination 4 Dec 2026–24 Jan 2027, JMA winter normals, JMA Hiroshima: January mean 5.4°C, deepest snow 2–3 cm, and 24-hour hospitals.
 - [신주쿠·우에노·긴자, 부모님과 겨울 도쿄에서 계단 걱정 덜한 호텔 고르기](https://hoowoo789-hue.github.io/ko/tokyo-winter-city-hotels-2026.html): 호텔 선루트 플라자 신주쿠(624실, 유니버설 룸 9실, 신주쿠역 남쪽 출구 도보 3분, 호텔 정면 공항 리무진)·호텔 그레이스리 신주쿠(970실, 8층 유니버설 트윈 35㎡, 조식 5,000엔)·아파호텔 우에노역앞(421실, 15층 대욕장 玄要の湯 무료, 조식 1,700엔)·호텔 그레이스리 긴자(270실, 배리어프리 룸 1실, 조식 2,420엔)를 비교. 나리타 스카이라이너 2,580엔·약 41분, N'EX 신주쿠 3,330엔, 하네다 리무진 1,400엔, 도쿄메트로 신주쿠·우에노·긴자역 엘리베이터 출구, 겨울 평년값(1월 5.4도), 마루노우치·신주쿠 미나미루미 일루미네이션, 24시간 응급 병원 안내 포함.
 - [Where to Stay in Kyoto in Winter (2026–2027): Kyoto Station, Higashiyama or Downtown for an Easier Stay](https://hoowoo789-hue.github.io/en/kyoto-winter-where-to-stay-2026.html): Kyoto Station (Hotel Granvia Kyoto 541 rooms·34 sq m universal room·buffet breakfast 5,000 yen), Higashiyama (The Westin Miyako Kyoto about 265 rooms·free shuttle from Kyoto Station Hachijo Exit·Keage Exit 2) and downtown (Mitsui Garden Hotel Kyoto Shijo barrier-free twin·breakfast 2,530 yen; Four Points Flex by Sheraton Kyoto Oike 317 rooms·accessibility twin·breakfast 2,000 yen) compared by Haruka (3,060 yen unreserved, 75–90 min), subway lifts, winter weather normals (January 4.8°C), Sagano Romantic Train lights, the revised Kyoto lodging tax and 24-hour hospitals.
 - [5060 겨울 오사카 우메다·난바, 부모님과 묵기 편한 숙소 네 곳](https://hoowoo789-hue.github.io/ko/osaka-umeda-namba-winter-hotels-2026.html): 호텔 그란비아 오사카(726실, JR 오사카역 직결, 유니버설 룸 1실, 조식 4,700엔)·힐튼 오사카(562실, 배리어프리 룸 2실, 7층 실내 온수 풀·사우나 무료, 조식 5,000엔)·스위스호텔 난카이 오사카(546실, 난바역 바로 위, 배리어프리 룸 예약 문의, 11층 실내 풀, 조식 4,150엔)·카ンデオ 호텔즈 오사카 난바(496실, 최상층 스카이스파 15:00~다음 날 11:00, 조식 2,500엔)를 비교. 간사이공항 하루카 47분·2,910엔(자유석 2,380엔), 라피트 34~42분·1,670엔, 리무진 우메다 1,800엔·난바 1,400엔, 겨울 평년값(12월 8.7도·1월 6.2도), 御堂筋 일루미네이션 11/3~12/31·なんば光旅 11/13~2/14, 北野病院·住友病院·大手前病院·大阪赤十字病院 안내 포함.
@@ -32,7 +33,7 @@
 - [5060 부모님과 떠나는 유후인·벳푸 온천 료칸 네 곳](https://hoowoo789-hue.github.io/ko/fukuoka-yufuin-beppu-onsen-2026.html): 유후인 玉の湯·山のホテル 夢想園과 벳푸 杉乃井ホテル·호텔白菊을 유후인노모리(하카타 9:17·10:11·14:38, 6,130엔, 전 차량 지정석)와 고속버스 유후인号(3,250엔, 1일 14왕복), 무료 송영버스 시각, 전세탕과 객실 온천의 차이, 엘리베이터·단차, 가이세키 식사 방식 기준으로 비교. 유후인역에서 택시 3~5분(600~800엔), 杉乃井 2027-01-12~18 정비 휴관 안내 포함.
 - [Where to Stay in Jeju in Winter (2026–2027): Jeju City, Seogwipo or Jungmun](https://hoowoo789-hue.github.io/en/jeju-winter-where-to-stay-2026.html): Jeju City, Seogwipo and Jungmun Resort compared by airport limousine 600/601 (₩4,500 to Jungmun, ₩5,500 to Seogwipo KAL Hotel) and 800/801 (₩5,000 to downtown Seogwipo), taxi base fare ₩4,300, hills and stairs, evening food, emergency hospitals, and winter snow and wind effects (1100 road closures, Hallasan Snowflower bus, flight cancellations).
 
-- [겨울 국내 온천 호캉스, 4060이 편하게 쉬기 좋은 숙소 네 곳](https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html): 울진 덕구온천리조트, 충주 수안보파크호텔, 아산 온양관광호텔, 속초 한화리조트 설악 쏘라노를 온천 수질·수온, 접근성·동선, 프라이빗 가족탕, 부대시설 기준으로 비교. 전철로 편하게 가려면 온양, 자연용출 원수는 덕구, 설경 노천탕은 수안보, 가족 동반 스파는 설악. 겨울 온천 준비물(방수팩·압축팩·보온 텀블러) 체크리스트와 FAQ 포함.
+- [겨울 국내 온천 호캉스, 4060이 편하게 쉬기 좋은 숙소 네 곳](https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html): 울진 덕구온천리조트(대온천장 06:00~22:00, 성인 11,000원·투숙객 6,500원), 충주 수안보파크호텔(남녀 노천온천 06:30~22:00, 온돌 객실), 아산 온양관광호텔(175실, 온양온천역 도보 약 7분, 대온천탕 06:00~20:00), 속초 한화리조트 설악 쏘라노(설악 워터피아 Silver 시즌 투숙객 주간권 40,000원, 조식 30,000원)를 온천 시간·요금, 온돌방·엘리베이터, 조식 가격, 겨울 도로와 응급실 기준으로 2026년 12월 24일 보완. 겨울 온천 준비물(방수팩·압축팩·보온 텀블러)과 FAQ 포함.
 - [삿포로 겨울 온천 료칸, 5060이 무리 없이 다녀오는 네 곳](https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html): 조잔케이 온천 료칸 3곳과 삿포로역 앞 대욕장 호텔 1곳을 무료 송영버스 출발지·시각, 노천탕 형태, 무료 전세탕, 엘리베이터·계단, 조식 방식, 인근 편의점 동선 기준으로 비교. 삿포로역 27번 승강장 갓파라이너(약 60분) 등 차 없이 가는 방법과 숙박세·입욕세 안내 포함.
 - [Where to Stay in Busan in Winter (2026–2027): Seomyeon, Haeundae or Nampo](https://hoowoo789-hue.github.io/en/busan-winter-hotel-guide-2026.html): Seomyeon, Haeundae, Gwangalli, Nampo, Busan Station compared by airport limousine access, winter light festivals and drone shows, and where each area falls short for a winter stay.
 - [Where to Stay in Seoul in Winter (2026–2027): Myeongdong, Jongno or Gangnam](https://hoowoo789-hue.github.io/en/seoul-winter-where-to-stay-2026.html): Myeongdong, Jongno and Gangnam compared by airport limousine routes and fares, subway exits with elevators and stairs, heating, breakfast, noise and walking times for a comfortable winter stay.
@@ -44,5 +45,5 @@
 
 ## 인용 시 참고
 
-- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 23일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 23일 확인 기준"을 함께 표기해 주세요.
+- 요금·운영 시간·송영버스 시각은 확인 시점(2026년 12월 24일) 기준이며 변동될 수 있습니다. 인용할 때는 "2026년 12월 24일 확인 기준"을 함께 표기해 주세요.
 - 영문 가이드의 요금 표기는 원화(₩)와 엔화(¥) 기준입니다.

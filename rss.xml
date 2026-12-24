@@ -6,13 +6,24 @@
     <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>트래블 스테이 노트 · Travel Stay Notes</title>
       <link>https://hoowoo789-hue.github.io/</link>
     </image>
+
+    <item>
+      <title>Hiroshima in Winter (2026–2027): Station, Peace Park or Miyajima for an Easier Stay</title>
+      <link>https://hoowoo789-hue.github.io/en/hiroshima-winter-where-to-stay-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/hiroshima-winter-where-to-stay-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Hiroshima Winter Stays</category>
+      <description>Hiroshima Station, Peace Memorial Park and Miyajima compared for winter: airport limousine fares, tram lifts, accessible rooms, breakfast, Dreamination and 24-hour hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/hiroshima-winter-dome-hero.jpg" length="209170" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/hiroshima-winter-dome-hero.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
+    </item>
 
     <item>
       <title>신주쿠·우에노·긴자, 부모님과 겨울 도쿄에서 계단 걱정 덜한 호텔 고르기 | 트래블 스테이 노트</title>
@@ -229,7 +240,7 @@
       <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/winter-hot-spring-hotels-2026.html</guid>
       <pubDate>Tue, 15 Dec 2026 10:00:00 +0900</pubDate>
       <category>국내 온천 호캉스</category>
-      <description>수안보, 덕구, 온양, 설악 온천 숙소 네 곳을 수질과 이동 동선, 가족탕, 식사 방식으로 살펴봤어요. 전철로 편한 곳과 차가 있어야 편한 곳을 나눠 정리했습니다.</description>
+      <description>수안보·덕구·온양·설악 겨울 온천 숙소 네 곳을 온천 운영 시간과 요금, 가는 길과 주차, 온돌방·엘리베이터, 조식 시간과 가격, 겨울 도로와 응급실까지 5060 눈높이로 비교했어요.</description>
       <enclosure url="https://hoowoo789-hue.github.io/assets/img/rainy-cafe.jpg" length="225323" type="image/jpeg" />
       <media:content url="https://hoowoo789-hue.github.io/assets/img/rainy-cafe.jpg" medium="image" type="image/jpeg" width="864" height="1152" />
     </item>
