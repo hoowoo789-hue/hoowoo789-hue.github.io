@@ -6,13 +6,24 @@
     <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>트래블 스테이 노트 · Travel Stay Notes</title>
       <link>https://hoowoo789-hue.github.io/</link>
     </image>
+
+    <item>
+      <title>센다이·마쓰시마 겨울여행, 부모님과 묵을 호텔은 역 앞과 바다 쪽으로 나눠 보세요 | 트래블 스테이 노트</title>
+      <link>https://hoowoo789-hue.github.io/ko/sendai-matsushima-winter-hotels-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/sendai-matsushima-winter-hotels-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0900</pubDate>
+      <category>해외 도시 · 센다이/마쓰시마</category>
+      <description>겨울 센다이·마쓰시마 호텔 네 곳을 공항철도와 JR 센세키선 이동, 유니버설·배리어프리 객실, 천연온천 대욕장, 조식 시간과 요금, 빛의 페이지엔트, 24시간 응급 병원까지 5060 눈높이로 비교했어요.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/sendai-matsushima-winter-hero.jpg" length="249659" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/sendai-matsushima-winter-hero.jpg" medium="image" type="image/jpeg" width="864" height="1152" />
+    </item>
 
     <item>
       <title>Hiroshima in Winter (2026–2027): Station, Peace Park or Miyajima for an Easier Stay</title>
@@ -229,7 +240,7 @@
       <guid isPermaLink="true">https://hoowoo789-hue.github.io/ko/sapporo-onsen-ryokan-2026.html</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
       <category>해외 온천 · 삿포로</category>
-      <description>조잔케이 온천 료칸 세 곳과 삿포로역 앞 대욕장 호텔 한 곳을 송영버스 출발지와 시각, 노천탕 모양, 엘리베이터와 계단, 조식과 상비약·병원까지 살펴봤어요. 차 없이 가는 방법도 함께 정리했습니다.</description>
+      <description>조잔케이 온천 료칸 세 곳과 삿포로역 앞 호텔 한 곳을 송영버스 출발지와 시각, 노천탕과 전세탕, 엘리베이터와 계단, 조식 시간, 숙박세·입욕세, 겨울 응급 병원까지 2026년 12월 25일 기준으로 다시 정리했어요.</description>
       <enclosure url="https://hoowoo789-hue.github.io/assets/img/jozankei-onsen-winter.jpg" length="158794" type="image/jpeg" />
       <media:content url="https://hoowoo789-hue.github.io/assets/img/jozankei-onsen-winter.jpg" medium="image" type="image/jpeg" width="900" height="1200" />
     </item>

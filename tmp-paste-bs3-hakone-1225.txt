@@ -1,0 +1,286 @@
+<div style="color:#222222;font-size:17px;line-height:1.85;text-align:left">
+
+<div style="background:#fff4e5;border:2px solid #e59a3c;border-radius:12px;padding:16px 18px;margin:0 0 24px 0;font-size:18px;line-height:1.7;font-weight:600;color:#5a3b12">
+이 글은 아고다·트립닷컴·쿠팡 파트너스 활동의 일환으로, 링크를 통한 예약·구매 시 일정액의 수수료를 제공받습니다.
+</div>
+
+<p style="margin:0 0 18px 0;">부모님 모시고 온천에 가려고 하면, 좋은 숙소를 고르는 일보다 ‘가는 길에 계단이 많지 않은지’가 더 신경 쓰이실 거예요. 하코네는 산자락이라 역에서 숙소까지 오르막이 많고, 이토와 아타미에도 언덕 위에 지은 호텔이 적지 않습니다.</p>
+
+<p style="margin:0 0 18px 0;">12월 18일에 처음 올린 글을 12월 25일 기준으로 다시 다듬었어요. 도쿄에서 두 시간 안쪽으로 닿는 하코네·이토·아타미 숙소 네 곳을, <b>역에서 숙소까지의 동선, 객실·엘리베이터와 계단, 대욕장 위치, 조식 시간과 요금, 겨울 비·눈, 밤에 아플 때 갈 응급 병원</b> 기준으로 정리했습니다.</p>
+
+<p style="margin:0 0 6px 0;"><img alt="겨울 하코네 온천 료칸의 노천탕과 산 풍경" src="https://hoowoo789-hue.github.io/assets/img/hakone-ito-onsen-hero.png" style="border-radius:12px;height:auto;width:100%;" /></p>
+<p style="color:#666666;font-size:15px;margin:0 0 24px 0;">겨울 온천은 해가 짧아서, 도착 시간을 넉넉히 잡는 편이 좋아요.</p>
+
+<div style="background:#eef7f3;border-left:5px solid #2f8f6b;border-radius:10px;margin:0 0 18px 0;padding:16px 18px;">
+<p style="color:#1f6b50;font-weight:700;margin:0 0 8px 0;">먼저 세 줄로 정리해 드릴게요</p>
+<ul style="margin:0;padding-left:20px;">
+<li style="margin:0 0 6px 0;">하코네에서 역에서 가장 가까운 곳은 <strong>유모토 후지야 호텔</strong>(149실)이에요. 역에서 도보 3분이고, 계단을 오르지 않는 전용 엘리베이터가 있습니다.</li>
+<li style="margin:0 0 6px 0;">역에서 조금 더 걷거나 셔틀을 타도 괜찮다면 <strong>덴세이엔</strong>(198실)이 편해요. 문폭 넓은 유니버설 트윈이 세 실 있습니다.</li>
+<li style="margin:0;">이토·아타미는 송영버스를 타는 쪽이 편합니다. <strong>이토 호텔 주라쿠</strong>(71실)와 <strong>아타미 코라쿠엔 호텔</strong>(189실)이 대표적이에요.</li>
+</ul>
+</div>
+
+<p style="margin: 18px 0 0; padding: 10px 14px; background: #f0fdfa; border-left: 4px solid #0f766e; border-radius: 8px; color: #134e4a; font-size: 17px; font-weight: 600; line-height: 1.55;">연말·1월 연휴엔 엘리베이터 가까운 객실과 무료취소 요금부터 먼저 마감돼요. 날짜만 넣어 빈방과 조식 조건부터 확인해 보세요.</p><div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px 0;">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Hakone" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 22px;background:#2f8f6b;color:#ffffff;font-size:17px;font-weight:700;text-decoration:none;border-radius:10px">아고다에서 하코네 빈방·조식 조건 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Hakone" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 22px;background:#c9502f;color:#ffffff;font-size:17px;font-weight:700;text-decoration:none;border-radius:10px">트립닷컴에서 하코네 무료취소 요금 보기</a>
+</div>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">1. 하코네·이토·아타미 숙소 네 곳, 역 동선과 계단부터 비교</h2>
+<p style="margin: 0 0 12px 0;">네 곳을 두 곳씩 표로 나눴어요. 기준은 역에서 숙소까지 오르막·계단, 엘리베이터, 조식, 응급 병원까지의 거리입니다.</p>
+<p style="font-size:18px;font-weight:700;margin:16px 0 8px;">① 유모토 후지야 호텔 · ② 덴세이엔</p>
+<div style="margin: 0 0 24px 0; overflow-x: auto;">
+<table style="border-collapse: collapse; font-size: 15px; line-height: 1.6; width: 100%;">
+<thead>
+<tr style="background: #f2f6f4;">
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">숙소</th>
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">유모토 후지야 호텔</th>
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">덴세이엔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">역에서 숙소까지</td>
+<td style="border:1px solid #cfd8d4;padding:10px"><b>하코네유모토역 도보 3분</b>, 전용 외부 엘리베이터 이용</td>
+<td style="border:1px solid #cfd8d4;padding:10px">도보 12~15분 또는 유료 순환 셔틀 약 5분(료칸 조합 공동, 1인 100엔 안내)</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">객실·엘리베이터·계단</td>
+<td style="border:1px solid #cfd8d4;padding:10px">149실·9층. <b>배리어프리 룸 1실</b>(30㎡·단차 없음), 객실 온천 있는 슈피리어 트윈 48㎡. 가족탕은 계단을 올라야 해요</td>
+<td style="border:1px solid #cfd8d4;padding:10px">198실. <b>유니버설 트윈 3실</b>(22㎡·문폭 85cm·단차 없음). 6층 여탕은 엘리베이터에 따라 계단 9단</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">대욕장·조식</td>
+<td style="border:1px solid #cfd8d4;padding:10px">대욕장 본관 2층 ‘유도 하야쿠모’(손잡이 있음), 조식 7:00~9:00(라스트인, 10:00 클로즈) 뷔페 <b>성인 3,500엔</b></td>
+<td style="border:1px solid #cfd8d4;padding:10px">여탕 6층·남탕 7층, 옥상 대노천탕 17m. 조식 7:00~9:30(입장 8:45) 뷔페, <b>조식권 2,750엔</b>(성인)</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">응급·병원</td>
+<td style="border:1px solid #cfd8d4;padding:10px">하코네 병원(오다와라 풍마쓰리)까지 차 20~30분 안팎. 유모토의 쓰치야 의원은 수·일 휴진</td>
+<td style="border:1px solid #cfd8d4;padding:10px">유모토 쓰치야 의원 도보권, 하코네 병원 차 25분 안팎</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p style="font-size:18px;font-weight:700;margin:16px 0 8px;">③ 이토 호텔 주라쿠 · ④ 아타미 코라쿠엔 호텔</p>
+<div style="margin: 0 0 24px 0; overflow-x: auto;">
+<table style="border-collapse: collapse; font-size: 15px; line-height: 1.6; width: 100%;">
+<thead>
+<tr style="background: #f2f6f4;">
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">숙소</th>
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">이토 호텔 주라쿠</th>
+<th style="border:1px solid #cfd8d4;padding:10px;text-align:left">아타미 코라쿠엔 호텔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">역에서 숙소까지</td>
+<td style="border:1px solid #cfd8d4;padding:10px"><b>이토역에서 차 5분</b>, 무료 송영 14:00·14:30·15:00·15:40·16:00(예약 불필요). 16:00 이후엔 전화하면 마중</td>
+<td style="border:1px solid #cfd8d4;padding:10px"><b>아타미역에서 무료 셔틀 약 10분</b> — 9:40~19:00 40분 간격, 예약 불필요</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">객실·엘리베이터·계단</td>
+<td style="border:1px solid #cfd8d4;padding:10px">71실, 언덕 위. 프런트 3층까지 에스컬레이터, 온천 세 곳이 2·3층. 노천탕 가는 길에 계단</td>
+<td style="border:1px solid #cfd8d4;padding:10px">189실(타워관·아쿠아스퀘어). 유니버설 룸이 각 건물에 1실씩, 휠체어 화장실은 두 건물 2층. 대욕장 탈의실에 단차</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">대욕장·조식</td>
+<td style="border:1px solid #cfd8d4;padding:10px">전 객실 바다 전망, <b>올인클루시브</b>(식사·음료 포함). 조식 7:30~10:00 뷔페(자유석)</td>
+<td style="border:1px solid #cfd8d4;padding:10px">타워관 대욕장 ‘우미노유’ 바다 전망. 조식 7:00~10:00 뷔페(HARBOR’S W 또는 TOP OF ATAMI). <b>객실 욕조는 온천 아님</b></td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">응급·병원</td>
+<td style="border:1px solid #cfd8d4;padding:10px"><b>이토 시민병원</b>이 같은 언덕 위(오카 196-1), <b>24시간 365일 응급</b></td>
+<td style="border:1px solid #cfd8d4;padding:10px"><b>아타미 도코로 기념병원</b> 응급실 24시간, 전화 0557-82-3000</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p style="color:#666666;font-size:15px;margin:0 0 16px 0;">※ 객실 수·운영 시간·요금은 2026년 12월 25일 각 숙소 공식 안내와 예약 사이트 표시를 확인한 값이에요. 요금은 시즌과 요금제에 따라 달라질 수 있어요.</p>
+
+<p style="margin:0 0 12px 0;"><b>① 유모토 후지야 호텔</b><br />추천 대상: 하코네유모토역에서 계단 없이 가장 가까이 가고 싶은 부모님<br />핵심 체크포인트: 역 도보 3분·전용 외부 엘리베이터, 배리어프리 룸 1실, 조식 7:00~9:00·성인 3,500엔, 주차 150대 무료<br />주의할 점: 배리어프리 룸이 1실뿐이고 가족탕은 계단을 올라야 해요.</p>
+<p style="margin:0 0 12px 0;"><b>② 덴세이엔</b><br />추천 대상: 유니버설 객실과 17m 옥상 노천탕을 함께 보고 싶은 분<br />핵심 체크포인트: 198실, 유니버설 트윈 3실(22㎡·문폭 85cm), 조식 7:00~9:30, 주차 170대 무료<br />주의할 점: 역에서 도보 12~15분이고 셔틀은 유료(1인 100엔 안내)이며, 6층 여탕 입구에 계단이 있을 수 있어요.</p>
+<p style="margin:0 0 12px 0;"><b>③ 이토 호텔 주라쿠</b><br />추천 대상: 바다를 보며 올인클루시브로 식사·음료 걱정 없이 쉬고 싶은 분<br />핵심 체크포인트: 71실, 이토역 무료 송영(14:00~16:00 5회), 조식 7:30~10:00, 이토 시민병원이 같은 언덕<br />주의할 점: 언덕 위라 도보는 어렵고, 노천탕까지 계단이 있어요.</p>
+<p style="margin:0 0 12px 0;"><b>④ 아타미 코라쿠엔 호텔</b><br />추천 대상: 도쿄에서 신칸센으로 빠르게, 셔틀과 바다 전망 대욕장을 원하는 분<br />핵심 체크포인트: 189실, 아타미역 셔틀 40분 간격·약 10분, 조식 7:00~10:00, 응급실 24시간 병원<br />주의할 점: 객실 욕조는 온천수가 아니에요. 주차 500엔/박, 2025년 4월부터 숙박세 200엔이 붙어요.</p>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">2. 숙소 네 곳, 예약 전에 확인할 것</h2>
+
+<h3 style="color:#1d3f33;font-size:19px;line-height:1.55;margin:26px 0 10px 0">① 유모토 후지야 호텔 — 역에서 3분, 계단을 피하는 길이 있어요</h3>
+<p style="margin:0 0 14px 0;">하코네유모토역에서 가장 부담 없이 닿는 곳이에요. 역 앞 아지사이바시 옆에 호텔 정문으로 바로 이어지는 전용 외부 엘리베이터가 있어서, 계단을 오르지 않고 로비까지 갈 수 있습니다. 정원은 149실이고 체크인 15:00, 체크아웃 11:00이에요.</p>
+<p style="margin:0 0 14px 0;">객실은 두 가지를 먼저 보시면 좋아요. 레인보우플라자 4층에 있는 배리어프리 룸은 30제곱미터에 문턱이 없고 욕실에 손잡이가 있습니다. 본관 4층의 온천 딸린 슈피리어 트윈은 48제곱미터로, 호텔에서 유일하게 객실 안에 온천이 들어와 있어요. 발이 불편하시면 이 두 객실을 먼저 물어보세요.</p>
+<p style="margin:0 0 14px 0;">대욕장은 본관 2층 ‘유도 하야쿠모’이고, 욕조 손잡이가 있어요. 다만 가족탕 네 실은 대욕장 입구에서 계단을 올라야 하고, 승강기가 있어도 몇 걸음 옮겨 타셔야 한다고 안내되어 있습니다. 무릎이 불편하시면 가족탕보다는 대욕장 쪽이 나아요.</p>
+<p style="margin:0 0 14px 0;">조식은 레스토랑 ‘히메사라’에서 7:00~9:00(라스트인, 10:00 클로즈) 일·양·중 뷔페로 나오고, 성인 3,500엔·초등학생 1,800엔·3세 이상 900엔이에요(세금·봉사료 포함). 8시 전후가 붐비니 이른 시간을 권해요. 주차는 150대 무료, 입욕세 150엔은 별도예요.</p>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 6px 0;">체크인 15시, 체크아웃 11시</li>
+<li style="margin: 0 0 6px 0;">주차 150대, 투숙객 무료</li>
+<li style="margin: 0 0 6px 0;">다목적 화장실이 본관 1층 레스토랑 ‘가쓰라’ 옆에 있어요</li>
+<li style="margin: 0;">휠체어와 목욕용 손잡이, 보조 의자를 무료로 빌릴 수 있습니다</li>
+</ul>
+<p style="margin:0 0 8px 0;">출처: <a href="https://www.yumotofujiya.jp/" target="_blank">유모토 후지야 호텔 공식</a>, <a href="https://www.yumotofujiya.jp/meal/hime/morning.html" target="_blank">조식 뷔페 안내</a>.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px 0">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Yumoto+Fujiya+Hotel" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#2f8f6b;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">아고다에서 유모토 후지야 호텔 빈방·조식 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Yumoto+Fujiya+Hotel" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#c9502f;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">트립닷컴에서 유모토 후지야 호텔 무료취소 요금 보기</a>
+</div>
+
+
+<h3 style="color:#1d3f33;font-size:19px;line-height:1.55;margin:26px 0 10px 0">② 덴세이엔 — 유니버설 객실이 따로 있는 유모토 료칸</h3>
+<p style="margin:0 0 14px 0;">유모토역에서 걸으면 12분에서 15분 정도예요. 조금 멀게 느껴지실 수 있는데, 역 앞에서 숙소를 도는 순환 셔틀버스를 타면 5분이고 편도 100엔 안내예요(료칸 조합 공동 운행, 초등학생 이하 무료). 짐이 있으실 때는 셔틀이 낫겠지요.</p>
+<p style="margin:0 0 14px 0;">이곳을 넣은 이유는 4층에 유니버설 트윈이 세 실 따로 있기 때문이에요. 22제곱미터에 침대 두 개, 출입문 폭이 85센티미터로 넓고 바닥에 문턱이 없습니다. 휠체어를 타고 들어갈 수 있는 화장실과 샤워 공간도 함께 있어요. 전 객실에 온수 세정 변기가 있는 것도 부모님 모실 때 은근히 편합니다.</p>
+<p style="margin:0 0 14px 0;">자랑인 옥상 대노천탕은 길이 17미터로, 여탕이 6층이고 남탕이 7층이에요. 15시부터 다음 날 9시까지 들어갈 수 있습니다. 다만 6층 여탕은 타는 엘리베이터에 따라 9단 정도 계단이 있다는 안내가 있으니, 어머니와 함께 가신다면 프런트에 ‘계단 없는 엘리베이터’로 안내해 달라고 미리 말씀해 두세요.</p>
+<p style="margin:0 0 14px 0;">조식은 2층 레스토랑 ‘다키미테이’에서 7:00~9:30(최종 입장 8:45) 뷔페로 나와요. 해산물덮밥·팬케이크·프렌치토스트가 있고, 조식권은 성인 2,750엔이에요(예약 요금제에 포함될 수 있으니 확인). 체크인 15:00, 체크아웃 10:00, 주차 170대 무료예요.</p>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 6px 0;">대욕장 안은 탈의실에서 욕조까지 단차가 거의 없고, 욕조 손잡이와 높은 의자가 있어요</li>
+<li style="margin: 0 0 6px 0;">가족탕은 12실, 1시간 2,200엔이고 당일 프런트에서 신청합니다</li>
+<li style="margin: 0 0 6px 0;">주차 170대, 투숙객 무료. 겨울에는 스노타이어나 체인을 챙기라고 안내하고 있어요</li>
+<li style="margin: 0;">돌아 나오는 길에 폭포가 있는 정원을 한 바퀴 도시면 좋아요</li>
+</ul>
+<p style="margin:0 0 8px 0;">출처: <a href="https://www.tenseien.co.jp/" target="_blank">덴세이엔 공식</a>, <a href="https://www.tenseien.co.jp/help/" target="_blank">자주 묻는 질문(셔틀·조식)</a>.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px 0">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Tenseien+Hakone" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#2f8f6b;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">아고다에서 덴세이엔 빈방·조식 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Tenseien+Hakone" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#c9502f;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">트립닷컴에서 덴세이엔 무료취소 요금 보기</a>
+</div>
+
+
+<h3 style="color:#1d3f33;font-size:19px;line-height:1.55;margin:26px 0 10px 0">③ 이토 호텔 주라쿠 — 바다를 보며 쉬고 싶은 날</h3>
+<p style="margin:0 0 14px 0;">이토역에서 차로 5분, 언덕 위에 있어요. 걸어서 올라가기에는 길이 가파르니, 무료 송영버스를 타시는 쪽을 권합니다. 송영은 14:00·14:30·15:00·15:40·16:00으로 정해져 있고 예약은 필요 없어요. 16:00가 넘으면 이토역에 도착한 뒤 호텔(0557-37-3161)로 전화하면 마중을 나와요. 돌아가는 차는 9:50·10:20·10:50·11:20이에요.</p>
+<p style="margin:0 0 14px 0;">온천이 세 곳이나 있어서 하루를 숙소에서 보내기 좋아요. 3층의 바다 보이는 노천탕 ‘겐센’은 15시부터 24시, 아침 5시부터 11시까지이고, 2층에는 ‘얀모노유’와 ‘유루카노유’가 있어 남녀가 시간대별로 바뀝니다. 사우나와 때리는 물이 있는 쪽은 얀모노유예요. <b>올인클루시브</b>라 식사와 음료(라운지 AYA-NAMI 포함)가 숙박료에 들어 있어요.</p>
+<p style="margin:0 0 14px 0;">프런트가 3층이라 입구에서 에스컬레이터를 타고 올라가야 하고, 노천탕까지 가는 길에도 계단이 꽤 있습니다. 계단이 힘드시면 프런트에서 가장 가까운 온천을 물어보시고, 식사는 뷔페(조식 7:30~10:00·자유석)라 자리를 골라 앉을 수 있어요.</p>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 6px 0;">총 71실, 전 객실이 바다 쪽을 향하고 있어요. 석식은 해산물 뷔페예요</li>
+<li style="margin: 0 0 6px 0;">이토 시민병원이 같은 언덕 위(오카 196-1)라, 몸이 안 좋을 때 차로 금방입니다. 24시간 응급(0557-37-2626)</li>
+<li style="margin: 0 0 6px 0;">주차장은 무료예요</li>
+<li style="margin: 0;">이토역 쪽은 저녁에 문을 닫는 가게가 많아, 필요한 것은 올라가기 전에 사 두세요</li>
+</ul>
+<p style="margin:0 0 8px 0;">출처: <a href="https://www.hotel-juraku.co.jp/ito/" target="_blank">이토 호텔 주라쿠 공식</a>, <a href="https://ito-shimin-hp.jp/treatment/emergencydepartment/" target="_blank">이토 시민병원 응급의학과</a>.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px 0">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Ito+Hotel+Juraku" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#2f8f6b;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">아고다에서 이토 호텔 주라쿠 빈방·조식 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Ito+Hotel+Juraku" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#c9502f;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">트립닷컴에서 이토 호텔 주라쿠 무료취소 요금 보기</a>
+</div>
+
+
+<h3 style="color:#1d3f33;font-size:19px;line-height:1.55;margin:26px 0 10px 0">④ 아타미 코라쿠엔 호텔 — 이동이 가장 편한 곳</h3>
+<p style="margin:0 0 14px 0;">도쿄역에서 신칸센으로 아타미까지 히카리는 35분, 고다마는 50분 정도예요. 역에 내리면 호텔 셔틀버스가 9시 40분부터 19시까지 40분 간격으로 서고, 예약 없이 탈 수 있습니다. 차로 10분이면 도착해요. 돌아가는 차는 호텔에서 8:30~22:20까지 40분 간격이에요.</p>
+<p style="margin:0 0 14px 0;">타워관 대욕장 ‘우미노유’는 창밖이 통째로 바다라서, 부모님이 좋아하시는 종류의 전망이에요. 유니버설 룸이 타워관과 아쿠아스퀘어에 한 실씩 있고, 휠체어 대응 화장실은 두 건물 2층에 있습니다. 객실은 총 189실이에요.</p>
+<p style="margin:0 0 14px 0;">한 가지만 꼭 알아 두세요. <b>객실 욕조는 온천이 아니에요.</b> 타워관은 데운 물이고, 아쿠아스퀘어는 샤워 부스만 있습니다. 온천은 대욕장에서 즐기시는 구조예요. 방에서도 온천에 몸을 담그고 싶으시면 이곳은 맞지 않습니다.</p>
+<p style="margin:0 0 14px 0;">조식은 7:00~10:00에 HARBOR’S W 또는 타워관 18층 TOP OF ATAMI에서 일·양식 뷔페로 나와요(당일 안내). 체크인·체크아웃은 타워관 14:00/11:00, 아쿠아스퀘어 15:00/10:00이에요. 주차는 1박 500엔이고, 2025년 4월부터 중학생 이상 숙박세 200엔이 별도예요.</p>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 6px 0;">대욕장 탈의실에서 씻는 곳으로 한 단 내려가는 단차가 있어요. 손잡이는 일부 욕조에만 있습니다</li>
+<li style="margin: 0 0 6px 0;">주차는 1박에 500엔입니다</li>
+<li style="margin: 0;">바로 옆 오션스파 후우아는 숙소에 따라 1회 무료 입장권이 나와요</li>
+</ul>
+<p style="margin:0 0 8px 0;">출처: <a href="http://www.atamikorakuen.co.jp/" target="_blank">아타미 코라쿠엔 호텔 공식</a>, <a href="https://atami-tokoro.jp/outpatient/emergency/" target="_blank">아타미 도코로 기념병원 응급 진료</a>.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px 0">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Atami+Korakuen+Hotel" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#2f8f6b;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">아고다에서 아타미 코라쿠엔 호텔 빈방·조식 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Atami+Korakuen+Hotel" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 20px;background:#c9502f;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:10px">트립닷컴에서 아타미 코라쿠엔 호텔 무료취소 요금 보기</a>
+</div>
+
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">3. 도쿄에서 가는 길 — 로망스카·신칸센·셔틀</h2>
+<div style="margin: 0 0 22px 0; overflow-x: auto;">
+<table style="border-collapse: collapse; font-size: 15px; line-height: 1.6; width: 100%;">
+<tbody>
+<tr style="background: #f2f6f4;">
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">신주쿠에서 하코네유모토</td>
+<td style="border:1px solid #cfd8d4;padding:10px">오다큐 로망스카, 갈아타지 않음. 가장 빠른 편 1시간 15분, 보통 1시간 30분. 2,470엔, 전 좌석 지정</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">하코네 안에서</td>
+<td style="border:1px solid #cfd8d4;padding:10px">하코네 프리패스. 신주쿠발 2일 7,100엔, 3일 7,500엔. 로망스카 특급료는 따로</td>
+</tr>
+<tr style="background: #f2f6f4;">
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">도쿄에서 아타미</td>
+<td style="border:1px solid #cfd8d4;padding:10px">도카이도 신칸센. 히카리 약 35분, 고다마 약 50분</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">아타미에서 이토</td>
+<td style="border:1px solid #cfd8d4;padding:10px">JR 이토선 구간열차. 바다 쪽 창가 자리가 좋아요</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p style="margin: 0 0 24px 0;">요금은 시즌과 날짜에 따라 달라서 여기에 적지 않았어요. 예약하실 날짜를 넣고 화면에서 확인하시는 편이 가장 정확합니다. 출처: <a href="https://www.odakyu.jp/romancecar/" target="_blank">오다큐 로망스카 공식 안내</a>, <a href="https://www.hakonenavi.jp/" target="_blank">하코네 관광 공식(하코네나비)</a>.</p>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">4. 겨울 하코네 날씨 — 비는 줄지만 산길은 얼어요</h2>
+<p style="margin:0 0 14px 0;">기상청 평년값(1991~2020년)으로 하코네의 평년 강수량은 12월 107.9mm, 1월 127.7mm, 2월 151.3mm로 한 해(3,561.3mm) 중 겨울이 가장 적어요. 다만 해발 855m 산간 관측소라 습기가 많고, 비나 눈이 오면 도로와 계단이 미끄러워요.</p>
+<p style="margin:0 0 24px 0;">겨울에는 해가 16시 30분쯤 지니, 11시 전에 출발해 온천에 두 번 들어가고 저녁을 드시는 일정이 넉넉해요. 노천탕에서 나올 때는 머리를 감싸고 바로 실내로 들어오세요. 출처: <a href="https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?block_no=0390&amp;prec_no=46&amp;view=" target="_blank">기상청 하코네 평년값(강수량)</a>.</p>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">5. 혹시 몸이 안 좋아지면 — 지역별 병원</h2>
+<div style="margin: 0 0 22px 0; overflow-x: auto;">
+<table style="border-collapse: collapse; font-size: 15px; line-height: 1.6; width: 100%;">
+<tbody>
+<tr style="background: #f2f6f4;">
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">하코네 유모토<br />쓰치야 의원</td>
+<td style="border:1px solid #cfd8d4;padding:10px">유모토 613, 역에서 도보 8분. 내과와 소아과. 수요일과 일요일은 쉬어요</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">하코네 입구<br />국립병원기구 하코네 병원</td>
+<td style="border:1px solid #cfd8d4;padding:10px">오다와라 후가마쓰, 풍마쓰리역 도보 3분. 내과·뇌신경내과·정형외과</td>
+</tr>
+<tr style="background: #f2f6f4;">
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">이토 시민병원<br />(0557-37-2626)</td>
+<td style="border:1px solid #cfd8d4;padding:10px">오카 196-1. <b>24시간 365일 응급</b>, 이토 호텔 주라쿠와 같은 언덕 위</td>
+</tr>
+<tr>
+<td style="border:1px solid #cfd8d4;padding:10px;font-weight:700">아타미 도코로 기념병원<br />(0557-82-3000)</td>
+<td style="border:1px solid #cfd8d4;padding:10px">쇼와초 20-20. 응급실을 24시간 운영. 먼저 전화로 문의하세요. 휴일·야간엔 3층 정문이 닫혀 1층 입구로 들어가요</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p style="margin: 0 0 24px 0;">하코네는 휴일 진료 병원이 날마다 바뀌어요. 급할 때는 소방서(0460-82-4511)에 전화하면 그날 당번 병원을 알려 주고, 가나가와 응급 상담 ♯7119도 쓸 수 있습니다. 구급차는 119예요. 평소 드시는 약과 약수첩은 꼭 챙기시고요. 출처: <a href="https://ito-shimin-hp.jp/" target="_blank">이토 시민병원</a>, <a href="https://atami-tokoro.jp/outpatient/emergency/" target="_blank">아타미 도코로 기념병원 응급 외래</a>.</p>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">6. 겨울 온천에서 부모님이 미끄러지지 않으려면</h2>
+
+<ul style="margin: 0 0 24px 0; padding-left: 20px;">
+<li style="margin: 0 0 8px 0;">탈의실과 욕장 사이가 미끄러워요. 욕실 슬리퍼보다 실내화를 신고 다니시는 편이 안전합니다</li>
+<li style="margin: 0 0 8px 0;">노천탕에서 나올 때 머리를 감싸고 바로 들어오세요. 하코네는 아침 기온이 영하로 내려가는 날이 있습니다</li>
+<li style="margin: 0 0 8px 0;">한 번에 10분을 넘기지 마시고, 중간에 물을 한 잔 드시게 하세요</li>
+<li style="margin: 0 0 8px 0;">계단이 있는 숙소는 체크인할 때 ‘가까운 방’으로 부탁해 두세요. 대부분 들어주십니다</li>
+<li style="margin: 0;">숙소 셔틀은 마지막 시간이 정해져 있어요. 도착하자마자 프런트에 물어보시면 마음이 놓입니다</li>
+</ul>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">7. 자주 물으시는 것들</h2>
+
+<p style="font-weight: 700; margin: 0 0 6px 0;">부모님 두 분만 보내도 괜찮을까요?</p>
+<p style="margin: 0 0 16px 0;">하코네는 역에서 숙소까지 짐이 문제예요. 유모토 후지야처럼 역에서 3분이고 엘리베이터가 있는 곳이면 두 분만 가셔도 무리가 적습니다. 택시를 한 번 쓰시면 더 편하고요.</p>
+
+<p style="font-weight: 700; margin: 0 0 6px 0;">온천에 들어가기 어려운 어른과 함께 가도 될까요?</p>
+<p style="margin: 0 0 16px 0;">객실에 온천이 있는 방을 고르시면 대욕장을 오가지 않아도 됩니다. 유모토 후지야의 슈피리어 트윈이 그런 방이고, 덴세이엔에는 노천탕이 딸린 객실도 있어요. 예약 전에 전화로 한 번 확인하시길 권합니다.</p>
+
+<p style="font-weight: 700; margin: 0 0 6px 0;">1박으로 다녀올 수 있나요?</p>
+<p style="margin: 0 0 16px 0;">가능합니다. 다만 겨울에는 해가 16시 30분쯤 지기 때문에, 11시 전에 출발하시면 온천에 두 번 들어가고 저녁을 드시는 일정이 됩니다. 아타미는 도쿄에서 신칸센으로 35분이라 1박도 여유로워요.</p>
+
+<p style="font-weight: 700; margin: 0 0 6px 0;">조식만 따로 사 먹을 수도 있나요?</p>
+<p style="margin: 0 0 16px 0;">덴세이엔은 조식권을 성인 2,750엔에 판매하고, 유모토 후지야는 조식 뷔페가 성인 3,500엔이에요. 다만 대부분의 요금제에 조식이 포함되어 있으니 예약 화면에서 먼저 확인해 보세요.</p>
+
+<h2 style="color:#1d3f33;font-size:23px;line-height:1.5;margin:34px 0 14px 0">8. 챙겨 가시면 좋은 것</h2>
+
+<p style="margin: 0 0 16px 0;">짐을 줄이면서도 있으면 편한 것들만 골랐어요. 가격은 2026년 12월 25일에 확인한 값이고, 바뀔 수 있습니다.</p>
+
+<ul style="margin: 0 0 20px 0; padding-left: 20px;">
+<li style="margin: 0 0 14px 0;">접이식 여행용 슬리퍼. 기차 안과 숙소 복도에서 신기 좋아요. 약 9,900원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=8104258872&amp;itemId=22933655162&amp;vendorItemId=89968000842" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:44px;padding:12px 20px;margin-top:8px;background:#f0f3f1;color:#1d3f33;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #cfd8d4;border-radius:8px">상품 보러 가기</a></li>
+<li style="margin: 0 0 14px 0;">극세사 무릎 담요. 로망스카 안이나 노천탕에서 나온 뒤에요. 약 4,700원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=6856161460&amp;itemId=110695143&amp;vendorItemId=3213207146" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:44px;padding:12px 20px;margin-top:8px;background:#f0f3f1;color:#1d3f33;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #cfd8d4;border-radius:8px">상품 보러 가기</a></li>
+</ul>
+<p style="margin: 0 0 8px 0;">포켓 핫팩 150그램 50개. 주머니에 하나씩 넣어 드리면 좋아하세요. 약 21,480원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=7746926863&amp;itemId=11821355274&amp;vendorItemId=95822045412" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:44px;padding:12px 20px;margin-top:8px;background:#f0f3f1;color:#1d3f33;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #cfd8d4;border-radius:8px">상품 보러 가기</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 26px 0;">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Tokyo+Onsen" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 22px;background:#2f8f6b;color:#ffffff;font-size:17px;font-weight:700;text-decoration:none;border-radius:10px">도쿄 근교 온천 숙소 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Tokyo+Onsen" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;min-height:48px;padding:14px 22px;background:#c9502f;color:#ffffff;font-size:17px;font-weight:700;text-decoration:none;border-radius:10px">날짜 넣고 비교하기</a>
+</div>
+
+<p style="margin: 0 0 6px 0;">이 글은 2026년 12월 25일에 각 숙소와 철도 회사, 병원의 공식 안내를 확인해 정리했습니다. 시설과 운행 시간은 바뀔 수 있으니, 예약 전에 한 번 더 확인해 보세요.</p>
+<p style="color:#666666;font-size:15px;margin: 0;">계단 수나 방 배치는 숙소마다 다릅니다. 전화로 ‘어르신 두 분이 간다’고 말씀하시면 대개 가장 편한 방으로 안내해 줍니다.</p>
+
+</div>
+<div style="margin:28px 0 8px;padding:18px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;">
+  <p style="margin:0 0 10px;font-size:17px;font-weight:700;color:#0f172a;">함께 살펴보면 좋은 같은 지역·주제 글</p>
+  <ul style="margin:0;padding-left:20px;line-height:1.75;font-size:15px;">
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_01384180187.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 겨울 시즈오카·이즈 온천, 슈젠지·도이·시모다·아타가와 숙소 네 곳</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/blog-post.html" style="color:#0f766e;text-decoration:underline;">눈 내리는 긴잔 온천과 자오 온천, 부모님 모시기 좋은 야마가타 겨울 숙소</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_0866816671.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 가나자와·가가 온천 겨울 숙소 네 곳</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_01302210637.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 고베·아리마 온천 겨울 숙소 네 곳</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_01343551379.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 홋카이도 노보리베쓰·도야코 겨울 온천 숙소 네 곳</a></li>
+  </ul>
+</div>
