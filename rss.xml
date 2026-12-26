@@ -6,13 +6,24 @@
     <description>4060·5060 시니어와 가족 여행자를 위한 숙소 비교 가이드. 국내 온천·호캉스와 아시아(삿포로·후쿠오카·서울·부산·제주) 숙소를 수질, 이동 동선, 조식, 프라이빗 탕, 실전 준비물 기준으로 정리합니다.</description>
     <language>ko</language>
     <copyright>© 2026 트래블 스테이 노트</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>트래블 스테이 노트 · Travel Stay Notes</title>
       <link>https://hoowoo789-hue.github.io/</link>
     </image>
+
+    <item>
+      <title>Okinawa in Winter (2026–2027): Onsen Resorts in Naha, Chatan, Onna and Motobu for an Easier Stay</title>
+      <link>https://hoowoo789-hue.github.io/en/okinawa-winter-onsen-resorts-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/okinawa-winter-onsen-resorts-2026.html</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Okinawa Winter Stays</category>
+      <description>Okinawa winter stays compared: airport limousine fares, accessible rooms, onsen and heated pools, breakfast, whale season, new tax and 24-hour hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/okinawa-winter-onsen-en-hero.jpg" length="175041" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/okinawa-winter-onsen-en-hero.jpg" medium="image" type="image/jpeg" width="864" height="1152" />
+    </item>
 
     <item>
       <title>센다이·마쓰시마 겨울여행, 부모님과 묵을 호텔은 역 앞과 바다 쪽으로 나눠 보세요 | 트래블 스테이 노트</title>

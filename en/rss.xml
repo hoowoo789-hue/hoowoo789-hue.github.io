@@ -6,13 +6,24 @@
     <description>English hotel area guides for winter travel in Korea and Asia: neighborhoods compared by airport access, station lifts, walk times, heating, breakfast and nearby hospitals.</description>
     <language>en</language>
     <copyright>© 2026 Travel Stay Notes</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:00 +0900</lastBuildDate>
     <atom:link href="https://hoowoo789-hue.github.io/en/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hoowoo789-hue.github.io/assets/img/beach-terrace.jpg</url>
       <title>Travel Stay Notes (EN)</title>
       <link>https://hoowoo789-hue.github.io/en/</link>
     </image>
+
+    <item>
+      <title>Okinawa in Winter (2026–2027): Onsen Resorts in Naha, Chatan, Onna and Motobu for an Easier Stay</title>
+      <link>https://hoowoo789-hue.github.io/en/okinawa-winter-onsen-resorts-2026.html</link>
+      <guid isPermaLink="true">https://hoowoo789-hue.github.io/en/okinawa-winter-onsen-resorts-2026.html</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0900</pubDate>
+      <category>Okinawa Winter Stays</category>
+      <description>Okinawa winter stays compared: airport limousine fares, accessible rooms, onsen and heated pools, breakfast, whale season, new tax and 24-hour hospitals.</description>
+      <enclosure url="https://hoowoo789-hue.github.io/assets/img/okinawa-winter-onsen-en-hero.jpg" length="175041" type="image/jpeg" />
+      <media:content url="https://hoowoo789-hue.github.io/assets/img/okinawa-winter-onsen-en-hero.jpg" medium="image" type="image/jpeg" width="864" height="1152" />
+    </item>
 
     <item>
       <title>Hiroshima in Winter (2026–2027): Station, Peace Park or Miyajima for an Easier Stay</title>
