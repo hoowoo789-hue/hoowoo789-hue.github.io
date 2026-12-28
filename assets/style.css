@@ -583,6 +583,31 @@ footer.site-footer {
   }
 }
 
+/* 2026-12-29: 요약 카드 3장(01·02·06) — 데스크톱 3열, 중간 폭 2열+3번째 중앙, 모바일 1열 */
+.summary-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 860px) {
+  .summary-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .summary-grid-3 > .summary-card:nth-child(3):last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 7px);
+  }
+}
+
+@media (max-width: 640px) {
+  .summary-grid.summary-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .summary-grid-3 > .summary-card:nth-child(3):last-child {
+    width: auto;
+  }
+}
+
 /* 기사 본문 인포그래픽 카드 (2026-12-28): Okinawa vs Hokkaido EN */
 .article-figure {
   margin: 24px auto 30px;
