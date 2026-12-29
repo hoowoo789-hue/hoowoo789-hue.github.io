@@ -1,0 +1,169 @@
+<div style="color: #222222; font-size: 17px; line-height: 1.85; text-align: left;">
+
+<div style="background: #fff4e5; border-radius: 12px; border: 2px solid #e59a3c; color: #5a3b12; font-size: 18px; font-weight: 600; line-height: 1.7; margin: 0 0 24px 0; padding: 16px 18px;">이 글은 아고다·트립닷컴·쿠팡 파트너스 활동의 일환으로, 링크를 통한 예약·구매 시 일정액의 수수료를 제공받습니다.</div>
+
+<p style="margin: 0 0 18px 0;">부모님 모시고 겨울 홋카이도 온천을 가려고 하면, 삿포로에서 얼마나 걸리는지와 대욕장까지 계단이 있는지가 먼저 걸리실 거예요. 노보리베쓰와 도야코는 삿포로에서 버스로 두 시간 안쪽, 기차로는 한두 시간이면 닿는 온천 마을입니다.</p>
+<p style="margin: 0 0 18px 0;">12월 18일에 올린 글을 12월 29일 기준으로 다시 다듬었어요. 노보리베쓰 두 곳(第一滝本館, 호텔 마호로바)과 도야코 두 곳(노노카제 리조트, 도야 서팰리스)을 골라 <b>대욕장 운영 시간, 삿포로발 송영버스, 계단과 엘리베이터, 이번 겨울에 쉬는 시설</b>을 각 숙소 공식 안내와 JR홋카이도·道南バス 안내로 다시 확인했어요. 눈길 계단을 피하는 방법과 인근 병원도 함께 담았습니다.</p>
+<p style="margin: 0 0 6px 0;"><img alt="눈 내리는 홋카이도 호숫가 온천의 노천탕과 따뜻한 등불" src="https://hoowoo789-hue.github.io/assets/img/noboribetsu-toyako-onsen-hero.png" style="border-radius: 12px; height: auto; width: 100%;" /></p>
+<p style="color: #666666; font-size: 15px; margin: 0 0 24px 0;">겨울 홋카이도는 해가 16시 30분 무렵 지기 때문에, 도착 시간을 넉넉히 잡는 편이 좋아요.</p>
+
+<div style="background: #eef6f7; border-left: 5px solid #0f766e; border-radius: 10px; margin: 0 0 18px 0; padding: 16px 18px;">
+<p style="color: #0f5a5a; font-weight: 700; margin: 0 0 8px 0;">먼저 네 줄로 정리해 드려요</p>
+<ul style="margin: 0; padding-left: 20px;">
+<li style="margin: 0 0 6px 0;">다섯 가지 샘물과 넓은 대욕장을 보고 싶으시면 <strong>第一滝本館</strong>이에요. 385실 규모라 휠체어용 엘리베이터와 장애인 화장실이 확인되고, 대욕장 내탕은 새벽 4시부터 밤 25시까지 열어요.</li>
+<li style="margin: 0 0 6px 0;">삿포로에서 유료 송영버스로 편하게 가시려면 <strong>호텔 마호로바</strong>가 좋아요. 삿포로 TV타워 옆에서 13시 15분에 출발하고, 편도 1,000엔에 7일 전까지 예약합니다.</li>
+<li style="margin: 0 0 6px 0;">호수를 바라보며 쉬고 싶으면 <strong>노노카제 리조트</strong>, 무료 송영버스를 타고 아이와 함께 물놀이까지 하려면 <strong>도야 서팰리스</strong>예요. 두 곳 모두 전 객실이 호수 쪽을 향해요.</li>
+<li style="margin: 0 0 6px 0;">병원은 노보리베쓰 시내의 <strong>JCHO登別病院</strong>이 24시간 응급을 받고, 도야코 온천의 진료소는 수요일 오후에만 진료해요. 그 시간이 아니면 이다테 적십자병원 응급센터로 가셔야 합니다.</li>
+</ul></div>
+
+<p style="margin: 18px 0 0; padding: 10px 14px; background: #f0fdfa; border-left: 4px solid #0f766e; border-radius: 8px; color: #134e4a; font-size: 17px; font-weight: 600; line-height: 1.55;">겨울 성수기엔 송영버스와 무료취소 객실부터 먼저 마감돼요. 날짜만 넣어 빈방과 조식 조건부터 확인해 보세요.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px 0;">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Noboribetsu+Toya" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 17px; font-weight: 700; min-height: 48px; padding: 14px 22px; text-decoration: none;" target="_blank">아고다에서 빈방·조식 조건 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Noboribetsu+Onsen" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 17px; font-weight: 700; min-height: 48px; padding: 14px 22px; text-decoration: none;" target="_blank">트립닷컴에서 무료취소 요금 보기</a>
+</div>
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">노보리베쓰 둘, 도야코 둘 — 송영버스와 계단·대욕장으로 나눠 봤어요</h2>
+<p style="margin: 0 0 14px 0;">기준은 네 가지예요. 삿포로에서 숙소까지 계단 없이 닿는지, 대욕장 운영 시간이 길고 요금이 합리적인지, 엘리베이터와 화장실 손잡이 같은 시설이 문서로 확인되는지, 그리고 밤에 몸이 안 좋을 때 병원이 가까운지입니다. 객실 수와 운영 시간은 2026년 12월 29일 각 숙소 공식 안내 기준이에요.</p>
+<div style="margin: 0 0 22px 0; overflow-x: auto;"><table style="border-collapse: collapse; font-size: 15px; line-height: 1.65; width: 100%;"><thead><tr style="background: #f0f6f7;"><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">숙소</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">삿포로에서</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">객실·엘리베이터</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">대욕장과 시간</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">5060 체크포인트</th></tr></thead><tbody><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>第一滝本館</b><br><span style="font-weight: 400;">노보리베쓰 · 385실</span></td><td style="border: 1px solid #cbd9dc; padding: 10px;">JR 특급 北斗로 登別역까지 약 1시간 10분(4,890엔), 버스 15분(450엔)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">385실, 본관·동관·서관·남관. 휠체어용 엘리베이터, 장애인 화장실 2곳</td><td style="border: 1px solid #cbd9dc; padding: 10px;">5가지 샘물 35개 욕조.<br>내탕 04:00~25:00, 노천·사우나 04:00~24:00(공식)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">지옥곡 바로 앞<br>2027-04-05~15 전관 휴관(공식)</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>호텔 마호로바</b><br><span style="font-weight: 400;">노보리베쓰 · 398실</span></td><td style="border: 1px solid #cbd9dc; padding: 10px;">삿포로 TV타워 옆 13:15 출발 송영버스(편도 1,000엔, 7일 전 예약) 또는 JR 登別역에서 버스 15분+도보 5분</td><td style="border: 1px solid #cbd9dc; padding: 10px;">398실, 지하 2층~10층. 객실 4~10층, 대욕장 지하 1·2층. 휠체어 대여(예약)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">4가지 샘물 31개 욕조.<br>14:00~3:00 / 4:00~9:30. 대욕장에 계단·단차 있음</td><td style="border: 1px solid #cbd9dc; padding: 10px;">1층 편의점<br>1층 장애인 화장실·휠체어 대여</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>노노카제 리조트</b><br><span style="font-weight: 400;">도야코 · 164실</span></td><td style="border: 1px solid #cbd9dc; padding: 10px;">삿포로역 북쪽 출구 13:30 출발 송영버스(편도 1,000엔, 직영 예약 시 무료). JR 洞爺역에서 버스 약 25분</td><td style="border: 1px solid #cbd9dc; padding: 10px;">164실 전 객실 호수 전망. 클럽관 1층 배리어프리 트윈 1실(56제곱미터)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">9층 대욕장과 최상층 천공 노천.<br>15:00~다음 날 11:00(새벽 1:30~4:00 청소)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">클럽관 배리어프리 1실<br>휠체어 무료 대여·다목적 화장실 1곳</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>도야 서팰리스</b><br><span style="font-weight: 400;">도야코·소베쓰초 · 324실</span></td><td style="border: 1px solid #cbd9dc; padding: 10px;">삿포로 시민홀(카나모토 홀) 주차장 앞 13:00 무료 버스(전화 예약 필수). JR 洞爺역에서 택시 20분</td><td style="border: 1px solid #cbd9dc; padding: 10px;">324실. 엘리베이터가 좁고 오래됐다는 후기. 장애인 대응 안내 없음</td><td style="border: 1px solid #cbd9dc; padding: 10px;">지하 1층 대욕장·인피니티 노천 05:00~25:00. 사우나 11:00~22:00</td><td style="border: 1px solid #cbd9dc; padding: 10px;">체크인 14:00 / 아웃 10:00<br>Water Land 2027-01-18~02-28 휴관</td></tr></tbody></table></div>
+
+<p style="color: #57534e; font-size: 15px; margin: 10px 0 22px;">※ 객실 수·운영 시간·요금은 2026년 12월 29일 각 숙소 공식 안내와 JR홋카이도·道南バス 안내에서 확인한 값이에요. 시즌과 예약 조건에 따라 달라질 수 있어요.</p>
+
+<div style="background: #f8faf9; border: 1px solid #d6e3dd; border-radius: 10px; margin: 0 0 14px 0; padding: 14px 16px;"><p style="color: #134e4a; font-size: 17px; font-weight: 700; margin: 0 0 8px 0;">第一滝本館</p><p style="margin: 0 0 14px 0;"><b>추천 대상</b> — 다섯 가지 샘물과 큰 대욕장을 원하는 분.</p><p style="margin: 0 0 14px 0;"><b>핵심 체크포인트</b> — 385실이고 지옥곡 바로 앞이에요. 휠체어용 엘리베이터, 장애인 화장실 2곳, 장애인 주차 5면이 공식 안내에 있어요. 내탕은 04:00~25:00, 노천·사우나는 04:00~24:00에 열어요.</p><p style="margin: 0;"><b>주의할 점</b> — 본관·동관·서관·남관으로 나뉘어 식당·대욕장까지 걷는 거리가 있어요. 로비·대욕장 가까운 저층 객실을 요청하세요. 입욕세는 1박 300엔 별도이고, 2027년 4월 5~15일은 전관 휴관이에요.</p></div>
+
+<div style="background: #f8faf9; border: 1px solid #d6e3dd; border-radius: 10px; margin: 0 0 14px 0; padding: 14px 16px;"><p style="color: #134e4a; font-size: 17px; font-weight: 700; margin: 0 0 8px 0;">호텔 마호로바</p><p style="margin: 0 0 14px 0;"><b>추천 대상</b> — 삿포로에서 버스 한 번으로 편하게 가고 싶은 분.</p><p style="margin: 0 0 14px 0;"><b>핵심 체크포인트</b> — 398실이고 삿포로 TV타워 옆에서 13:15에 출발하는 송영버스가 있어요(편도 1,000엔·7일 전 예약). 네 가지 샘물 31개 욕조를 갖췄고 1층에 편의점이 있어요.</p><p style="margin: 0;"><b>주의할 점</b> — 대욕장에 계단과 단차가 있다고 호텔이 안내해요. 장애인 전용 객실은 없고 노천탕이 딸린 준배리어프리 객실이 8실 있어요. 예약 인원이 9명 이하면 버스가 운행하지 않아요.</p></div>
+
+<div style="background: #f8faf9; border: 1px solid #d6e3dd; border-radius: 10px; margin: 0 0 14px 0; padding: 14px 16px;"><p style="color: #134e4a; font-size: 17px; font-weight: 700; margin: 0 0 8px 0;">노노카제 리조트</p><p style="margin: 0 0 14px 0;"><b>추천 대상</b> — 호수 전망과 조용한 온천을 원하는 분.</p><p style="margin: 0 0 14px 0;"><b>핵심 체크포인트</b> — 164실 전 객실이 호수를 바라봐요. 클럽관 1층에 배리어프리 트윈 1실(56제곱미터)이 있고, 휠체어를 무료로 빌릴 수 있어요. 삿포로역 북쪽 출구 13:30 출발 버스가 다녀요(직영 예약 시 무료).</p><p style="margin: 0;"><b>주의할 점</b> — 그 외 객실은 현관·샤워부스 입구에 약 15cm 단차가 있어요. 삿포로발 버스는 8명 이상 단체는 받지 않으니 일찍 예약하세요.</p></div>
+
+<div style="background: #f8faf9; border: 1px solid #d6e3dd; border-radius: 10px; margin: 0 0 14px 0; padding: 14px 16px;"><p style="color: #134e4a; font-size: 17px; font-weight: 700; margin: 0 0 8px 0;">도야 서팰리스 리조트&스파</p><p style="margin: 0 0 14px 0;"><b>추천 대상</b> — 아이와 물놀이도 하고 인피니티 노천탕을 보고 싶은 분.</p><p style="margin: 0 0 14px 0;"><b>핵심 체크포인트</b> — 324실이고 삿포로 시민홀 주차장 앞에서 13:00에 무료 버스가 출발해요(호텔 전화 예약 필수). 대욕장은 05:00~25:00에 열려요.</p><p style="margin: 0;"><b>주의할 점</b> — 엘리베이터가 좁고 오래됐다는 후기가 있어요. 실내 수영장 Water Land가 2027년 1월 18일~2월 28일 정비로 닫아요. 배리어프리 안내가 없어 휠체어는 예약 전에 확인하세요.</p></div>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">① 第一滝本館 — 지옥곡 바로 앞, 다섯 가지 샘물과 385실</h2>
+<p style="margin: 0 0 14px 0;">노보리벳쓰 온천가 안쪽, 지옥곡 바로 앞에 서 있는 385실 대형 료칸이에요. 1,500평 크기의 대욕장에 유황천, 산성 녹반천, 중탄산나트륨천(중조천), 식염천, 망초천 <b>다섯 가지 샘물</b>을 끌어와 <b>35개 욕조</b>로 써요. 한 번 묵으면 다른 샘물을 번갈아 들어가 볼 수 있는 곳이에요.</p>
+<p style="margin: 0 0 14px 0;">공식 FAQ 기준으로 대욕장 <b>내탕은 새벽 4시부터 밤 25시까지</b>, <b>노천탕·사우나는 4시부터 24시까지</b> 열어요. 수건은 대욕장 입구 카운터에서 주고, 25m 온수풀은 <b>08:00~22:00</b>에 연중 열려 있어요(겨울에는 노천 자쿠지를 닫아요). 체크인 전이나 체크아웃 뒤에도 대욕장과 풀을 무료로 쓸 수 있고, 짐은 프런트에 맡길 수 있어요.</p>
+<p style="margin: 0 0 14px 0;"><b>5060 기준으로 이곳의 장점</b>은 규모예요. 휠체어용 엘리베이터, 장애인 화장실 2곳, 장애인 주차 5면이 공식 안내에 확인돼요. 다만 건물이 본관·동관·서관·남관으로 나뉘어 있어 식당과 대욕장까지 걷는 거리가 조금 있어요. 예약할 때 <b>‘로비와 대욕장에 가까운 저층 객실’</b>을 요청해 두시면 훨씬 편합니다. 입욕세는 1박에 300엔이 별도예요.</p>
+<p style="margin: 0 0 14px 0;">삿포로에서는 JR 특급 北斗로 登別역까지 약 1시간 10분, 역에서 道南バス로 15분(<b>450엔</b>, ‘第一滝本館前’ 하차 도보 1분)이에요. 택시는 약 2,500엔입니다. 호텔 송영버스는 없고, 삿포로에서 고속버스 ‘高速おんせん号’(완전 예약제, 약 1시간 50분~2시간 20분)를 타거나 ‘白鳥号’로 登別역까지 간 뒤 시내버스를 갈아타는 방법이 있어요. 참고로 <b>2027년 4월 5일~15일</b>에는 전관 휴관이 공지됐으니 봄 일정이라면 피하세요.</p>
+<p style="margin: 0 0 14px 0;">주소: 홋카이도 노보리벳쓰시 노보리벳쓰온센초 55, 전화 0143-84-2111<br />체크인 14:00 / 체크아웃 10:00, 입욕세 300엔 별도<br />주차 무료, 도착하면 정문에 먼저 들러 주차 위치를 안내받아요</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://takimotokan.co.jp/" style="color: #0f766e;" target="_blank">第一滝本館 공식</a>, <a href="https://takimotokan.co.jp/ja/faq/" style="color: #0f766e;" target="_blank">자주 묻는 질문(대욕장 시간·풀)</a>, <a href="https://takimotokan.co.jp/ja/facility/" style="color: #0f766e;" target="_blank">시설 안내</a>, <a href="https://takimotokan.co.jp/ja/news/annual-maintenance2027/" style="color: #0f766e;" target="_blank">2027년 4월 메인터넌스 휴관 안내</a>.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 30px;"><a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Dai-ichi+Takimotokan" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">아고다에서 第一滝本館 빈방·조식 보기</a><a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Dai-ichi+Takimotokan" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">트립닷컴에서 第一滝本館 무료취소 요금 보기</a></div>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">② 호텔 마호로바 — 삿포로 TV타워 13:15 송영버스와 31개 욕조</h2>
+<p style="margin: 0 0 14px 0;">노보리벳쓰 온천가 중심, 버스터미널에서 도보 5분 거리의 398실 료칸이에요. 지하 2층부터 10층까지 있고, 객실은 4~10층, 식당은 2~3층, 대욕장은 지하 1~2층에 있어요. 1층에는 편의점이 있어 물과 간식을 방에서 가깝게 살 수 있습니다.</p>
+<p style="margin: 0 0 14px 0;">대욕장에는 네 가지 샘물을 끌어와 <b>31개 욕조</b>를 운영해요. 대욕장은 <b>14:00~3:00과 4:00~9:30</b>에 열고, 노천탕은 14:00~24:00과 4:00~9:30, 사우나는 14:00~22:00이에요. 입욕세 300엔과 홋카이도 숙박세(2026년 4월 1일 숙박분부터)가 별도입니다.</p>
+<p style="margin: 0 0 14px 0;"><b>삿포로에서 오시는 길</b>이 이곳의 장점이에요. 삿포로 TV타워 옆에서 <b>13시 15분</b>에 출발하는 유료 송영버스가 호텔까지 바로 데려다줘요. 편도 1,000엔, 왕복 2,000엔이고 이용일 7일 전까지 완전 예약제예요. 예약 인원이 9명 이하면 운행하지 않으니 일찍 예약하세요. 돌아가는 버스는 호텔에서 10시에 출발해 삿포로 TV타워 옆에 내려 줍니다. 기차로는 삿포로역에서 登別역까지 약 1시간 10분, 역에서 버스 15분 뒤 ‘登別温泉’ 하차 도보 5분이에요.</p>
+<p style="margin: 0 0 14px 0;"><b>5060 기준으로 꼭 알아 두실 점</b>은 대욕장에 계단과 단차가 있다고 호텔이 안내한다는 거예요. 무릎이 불편하시면 프런트에 ‘단차가 적은 동선’을 미리 물어보세요. 1층에 장애인용 화장실이 있고 휠체어를 빌릴 수 있으며(예약), 장애인 전용 객실은 없지만 노천탕이 딸린 ‘준배리어프리’ 객실이 8실 있다고 안내돼요. 객실이 4층부터라 엘리베이터로 오르내려야 하니, 저층 객실을 요청하시면 좋습니다.</p>
+<p style="margin: 0 0 14px 0;">주소: 홋카이도 노보리벳쓰시 노보리벳쓰온센초 65, 전화 0143-84-2211<br />체크인 14:00 / 체크아웃 10:00, 입욕세 300엔 별도<br />객실 구성: 화실 301실, 양실 71실, 화양실 5실, 기타 21실</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://h-mahoroba.jp/" style="color: #0f766e;" target="_blank">호텔 마호로바 공식</a>, <a href="https://h-mahoroba.jp/access/" style="color: #0f766e;" target="_blank">교통·송영버스 안내</a>.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 30px;"><a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Hotel+Mahoroba+Noboribetsu" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">아고다에서 호텔 마호로바 빈방·조식 보기</a><a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Hotel+Mahoroba+Noboribetsu" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">트립닷컴에서 호텔 마호로바 무료취소 요금 보기</a></div>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">③ 노노카제 리조트 — 164실 전 객실 호수 전망, 배리어프리 트윈 1실</h2>
+<p style="margin: 0 0 14px 0;">도야코 온천가 남쪽, 호수 바로 앞에 선 164실 리조트예요. 모든 객실이 호수를 바라보고, 캐주얼한 ‘스파 리조트관’과 조금 더 조용한 ‘노노카제 클럽관’으로 나뉩니다. 클럽관에는 전망 욕조가 딸린 객실과 라운지가 따로 있어요.</p>
+<p style="margin: 0 0 14px 0;">대욕장은 9층의 EZOFUJI, 최상층에는 호수와 이어진 듯한 천공 노천탕 TENQOO가 있어요. <b>15:00~다음 날 11:00</b>까지 열고, 새벽 1시 30분~4시에는 청소와 남녀 교대 시간이라 잠시 닫습니다. 유료 전세탕 ‘천공 전세탕’은 16:00~24:00에 50분 3,300엔이고, 마지막 입장 시각은 예약할 때 확인하세요. 입욕세 100엔과 도야코초 숙박세가 별도입니다.</p>
+<p style="margin: 0 0 14px 0;"><b>5060 기준</b>으로는 클럽관 1층에 <b>배리어프리 트윈 1실(56제곱미터)</b>이 준비돼 있어요. 문 앞이 경사로이고 화장실과 욕실에 손잡이가 있어 휠체어로 객실에 들어갈 수 있어요. 다만 그 외 객실은 현관과 샤워 부스 입구에 약 15cm 단차가 있고 손잡이가 없으니, 무릎이 불편하시면 배리어프리 객실을 먼저 문의해 보세요. 휠체어는 무료로 빌릴 수 있고, 로비층 안쪽에 다목적 화장실이 1곳 있어요.</p>
+<p style="margin: 0 0 14px 0;"><b>삿포로발 송영버스</b>는 삿포로역 북쪽 출구 13시 30분 출발, 호텔 도착 16시예요. 돌아오는 버스는 호텔에서 10시에 출발해 12시 30분에 삿포로역 북쪽 출구에 닿습니다. 편도 1,000엔이지만 호텔에 전화하거나 공식 홈페이지로 직접 예약하면 무료예요(공식 안내). 좌석이 차면 마감되고 8명 이상 단체는 받지 않으니 미리 잡으세요. 신치토세 공항발 버스도 14:00 출발로 편도 1,500엔(직영 예약 시 1,000엔)이에요. JR 洞爺역에서는 道南バス로 약 25분 ‘桜町’ 하차 도보 2분이에요.</p>
+<p style="margin: 0 0 14px 0;">주소: 홋카이도 아부타군 도야코초 도야코온센 29-1, 전화 0570-026571<br />체크인 15:00~19:00 / 체크아웃 11:00<br />주차 무료(약 60대)</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://nonokaze-resort.com/" style="color: #0f766e;" target="_blank">노노카제 리조트 공식</a>, <a href="https://nonokaze-resort.com/access" style="color: #0f766e;" target="_blank">교통·송영버스 시간표</a>.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 30px;"><a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=The+Lake+View+Toya+Nonokaze+Resort" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">아고다에서 노노카제 리조트 빈방·조식 보기</a><a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Nonokaze+Resort+Toyako" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">트립닷컴에서 노노카제 리조트 무료취소 요금 보기</a></div>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">④ 도야 서팰리스 리조트&스파 — 무료 송영버스와 1월 풀 휴관</h2>
+<p style="margin: 0 0 14px 0;">도야코 온천가 동쪽, 소베쓰초에 있는 324실 대형 리조트예요. 지하 1층 대욕장 ‘온천 테라스 水波·風波’는 호수와 이어진 듯한 인피니티 설계의 노천탕과 실크탕, 졸욕, 수욕, 사우나를 갖추고 있어요. 운영 시간은 <b>5:00~25:00</b>, 사우나는 11:00~22:00입니다. 체크인 14:00, 체크아웃 10:00이에요.</p>
+<p style="margin: 0 0 14px 0;"><b>이번 겨울에 꼭 확인하실 것</b>이 있어요. 아이와 함께 온 가족이 좋아하는 실내 수영장 ‘Water Land’(14:00~20:00, 투숙객 무료)가 <b>2027년 1월 18일~2월 28일</b> 정비로 휴관한다고 공지됐어요(2월 28일은 일요일, 3월 1일 14시 재개 예정). 12월 19일 14시에 다시 열었고, 대욕장은 정상 운영해요. 물놀이가 목적이라면 1월 중순~2월 말 일정은 피하세요.</p>
+<p style="margin: 0 0 14px 0;"><b>삿포로 무료 송영버스</b>는 삿포로 시민홀(카나모토 홀) 주차장 앞에서 <b>12시 45분 집결, 13시 출발</b>(15:30 도착)이에요. 돌아오는 버스는 9시 45분에 출발해 12시 15분에 대통서 3초메에 닿아요. 호텔에 전화(09:00~18:00)로 미리 예약해야 하고, 버스에 호텔 이름이나 표지가 없어 승차구에서 직원이 안내한다고 해요. JR 洞爺역에서는 호텔 송영이 없어 택시로 약 20분(2,000~3,000엔) 또는 道南バス로 25분(390엔, ‘東町サンパレス’ 하차 도보 1~2분)이에요.</p>
+<p style="margin: 0 0 14px 0;"><b>5060 기준</b>으로는 엘리베이터가 좁고 오래돼 체크아웃 시간대에 사람과 캐리어가 몰린다는 후기가 있어요. 시간을 여유 있게 잡으시고, 시설 안내에 배리어프리 대응이 없다고 적혀 있으니 휠체어가 필요하면 예약 전에 꼭 확인하세요. 주차장은 312대까지 무료이고, 뷔페 식사가 나옵니다.</p>
+<p style="margin: 0 0 14px 0;">주소: 홋카이도 유바리군 소베쓰초 도야코온센 7-1, 전화 0142-75-1111<br />체크인 14:00~19:00 / 체크아웃 10:00<br />2027년 11월 9일~11일 휴관 예정(11월 12일 체크인부터 재개)</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://www.toyasunpalace.co.jp/" style="color: #0f766e;" target="_blank">도야 서팰리스 공식</a>, <a href="https://www.toyasunpalace.co.jp/access/" style="color: #0f766e;" target="_blank">교통·무료 송영버스 안내</a>, <a href="https://www.toyasunpalace.co.jp/pool/" style="color: #0f766e;" target="_blank">Water Land 휴관 공지</a>.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 30px;"><a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Toya+Sun+Palace+Resort+And+Spa" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">아고다에서 도야 서팰리스 빈방·조식 보기</a><a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Toya+Sun+Palace" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 16px; font-weight: 700; min-height: 48px; padding: 14px 20px; text-decoration: none;" target="_blank">트립닷컴에서 도야 서팰리스 무료취소 요금 보기</a></div>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">삿포로에서 노보리베쓰·도야코까지 — 특급 北斗와 道南バス 요금</h2>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 8px 0;"><b>삿포로역 → 登別역</b>: JR 특급 北斗·すずらん 약 1시간 10분. 지정석 포함 4,890엔</li>
+<li style="margin: 0 0 8px 0;"><b>登別역 → 노보리벳쓰 온천</b>: 道南バス 15분, 450엔(IC 카드 불가). ‘第一滝本前’ 하차 도보 1분, ‘登別温泉’ 하차 도보 5~7분</li>
+<li style="margin: 0 0 8px 0;"><b>삿포로 → 노보리벳쓰 온천 직행</b>: 道南バス ‘高速おんせん号’ 약 1시간 50분~2시간 20분, 2,800~3,800엔, 완전 예약제(출발 2시간 전까지 웹 예약)</li>
+<li style="margin: 0 0 8px 0;"><b>삿포로역 → 洞爺역</b>: JR 특급 北斗 약 1시간 50분~2시간, 지정석 포함 6,690엔</li>
+<li style="margin: 0 0 8px 0;"><b>登別역 → 洞爺역</b>: JR 특급 北斗 약 40분, 지정석 포함 3,060엔</li>
+<li style="margin: 0 0 8px 0;"><b>新千歳空港 → 노보리벳쓰</b>: 高速登別温泉エアポート号 약 1시간 10~15분, 1,900~2,400엔, 완전 예약제</li>
+</ul>
+<p style="margin: 0 0 14px 0;">요금은 시즌과 날짜에 따라 달라서 숙박 요금은 여기에 적지 않았어요. 예약하실 날짜를 넣고 화면에서 확인하시는 편이 가장 정확합니다. 노보리벳쓰의 시내버스는 IC 카드를 쓰지 못하니 현금이나 VISA 터치 결제를 준비하세요.</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://www.jrhokkaido.co.jp/" style="color: #0f766e;" target="_blank">JR홋카이도 공식</a>, <a href="https://www.donanbus.co.jp/" style="color: #0f766e;" target="_blank">道南バス 공식</a>.</p>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">노보리베쓰·도야코 겨울 날씨 — 기온과 해 지는 시각</h2>
+<p style="margin: 0 0 14px 0;">노보리벳쓰와 도야코 모두 12~2월 아침 기온이 영하로 내려가는 날이 많고 눈이 자주 와요. 도야코는 호수 바람이 세게 불 때가 있어 목도리와 장갑이 꼭 필요합니다. 해가 진 뒤 온천 거리 기온이 금세 떨어지니, 낮에 산책을 마치고 저녁에는 숙소 안에서 지내는 일정이 편해요. 실제 기온과 적설은 기상청 평년값에서 지역을 골라 확인하실 수 있어요.</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://www.data.jma.go.jp/stats/etrn/index.php" style="color: #0f766e;" target="_blank">기상청 평년값</a>, <a href="https://noboribetsu-spa.jp/" style="color: #0f766e;" target="_blank">登別観光協会</a>, <a href="https://www.laketoya.com/" style="color: #0f766e;" target="_blank">洞爺湖観光情報</a>.</p>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">밤에 몸이 안 좋아지면 — JCHO登別病院·伊達赤十字病院과 119</h2>
+<div style="margin: 0 0 22px 0; overflow-x: auto;"><table style="border-collapse: collapse; font-size: 15px; line-height: 1.65; width: 100%;"><thead><tr style="background: #f0f6f7;"><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">병원</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">위치·전화</th><th style="border: 1px solid #cbd9dc; padding: 10px; text-align: left;">메모</th></tr></thead><tbody><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>JCHO登別病院</b><br>(登別病院)</td><td style="border: 1px solid #cbd9dc; padding: 10px;">登別市登別東町3-10-22<br>0143-80-1115</td><td style="border: 1px solid #cbd9dc; padding: 10px;">정형외과·외과·내과·뇌신경내과·비뇨기과·재활의학과. JR 登別역 도보 10분. 온천가에서 차로 15분 안팎</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>三愛病院</b></td><td style="border: 1px solid #cbd9dc; padding: 10px;">登別市中登別町24-12</td><td style="border: 1px solid #cbd9dc; padding: 10px;">내과·순환기내과·정형외과 등. ‘登別伊達時代村前’ 버스정류장 근처</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>市立室蘭総合病院</b><br><b>日鋼記念病院</b></td><td style="border: 1px solid #cbd9dc; padding: 10px;">室蘭市山手町3-8-1, 0143-25-3111<br>室蘭市新富町1-5-13, 0143-24-1331</td><td style="border: 1px solid #cbd9dc; padding: 10px;">큰 응급 진료가 필요할 때 차로 40분 안팎</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>洞爺湖温泉診療所</b></td><td style="border: 1px solid #cbd9dc; padding: 10px;">洞爺湖町洞爺湖温泉69-1, 0142-73-2220</td><td style="border: 1px solid #cbd9dc; padding: 10px;">내과, 수요일 13:30~15:30만 진료. 응급·야간 진료는 하지 않아요</td></tr><tr><td style="border: 1px solid #cbd9dc; font-weight: 700; padding: 10px;"><b>洞爺協会病院</b><br><b>伊達赤十字病院</b></td><td style="border: 1px solid #cbd9dc; padding: 10px;">洞爺湖町高砂町126, 0142-74-2555<br>伊達市末永町81, 0142-23-2211</td><td style="border: 1px solid #cbd9dc; padding: 10px;">야간·휴일 당번 진료는 胆振西部救急センター(伊達赤十字病院内)에서 운영. 운영 시간은 당번표 확인</td></tr></tbody></table></div>
+
+<p style="margin: 0 0 14px 0;">응급 상황이면 <b>119</b>에 전화하세요. 노보리벳쓰 온천 거리와 도야코 온천 거리 모두 큰 병원이 마을 안에 없어, 평소 드시는 약과 약수첩, 처방전 사진은 꼭 챙기시는 편이 안전해요. 상비약은 노보리벳쓰 온천가의 드럭스토어나 편의점, 도야코의 편의점에서 기본적인 것은 살 수 있습니다. 참고로 <b>#7119(救急安心センターさっぽろ)</b>는 삿포로시와 주변 11개 시·정·촌에서만 운영되어 노보리벳쓰·도야코에서는 쓸 수 없어요. 어린이 야간 상담은 별도 번호(#8000)가 있으니 119와 함께 기억해 두세요.</p>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://noboribetsu.jcho.go.jp/" style="color: #0f766e;" target="_blank">JCHO登別病院 공식</a>, <a href="https://date.jrc.or.jp/" style="color: #0f766e;" target="_blank">伊達赤十字病院 공식</a>, <a href="https://www.city.date.hokkaido.jp/hotnews/detail/00001586.html" style="color: #0f766e;" target="_blank">伊達市 야간·휴일 구급 의료 안내</a>, <a href="https://www.city.sapporo.jp/s045/201900.html" style="color: #0f766e;" target="_blank">救急安心センターさっぽろ(삿포로 권역)</a>.</p>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">이번 겨울 노보리베쓰·도야코에서 열리는 행사</h2>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 8px 0;"><b>노보리벳쓰 지옥곡 ‘오니비의 길’</b>: 해가 진 뒤부터 21:30까지 등불이 유보도를 비춰요(연중, 무료). 겨울에는 ‘어둠의 지옥 워크 나이트 어드벤처’가 2026년 11월 1일~2027년 3월 31일 열려요(12월 31일~1월 3일 제외). 노보리벳쓰 온천 축제 ‘유마쓰리’는 2월 3~4일이에요.</li>
+<li style="margin: 0 0 8px 0;"><b>도야코 일루미네이션 터널</b>: 2026년 11월 1일~2027년 4월 27일, 니기와이 광장에서 약 40만 개 전구와 길이 70m의 빛 터널이 빛나요. 2월 28일까지는 17:00~22:00, 3월 1일부터는 18:00~22:00이에요.</li>
+<li style="margin: 0 0 8px 0;"><b>도야코 온천 겨울 불꽃</b>: 2027년 2월 3일~12일 매일 20:30부터 약 8분간 음악과 함께 불꽃이 올라요. 호숫가 어느 숙소에서도 볼 수 있어요(악천후 중지).</li>
+</ul>
+<p style="margin: 0 0 14px 0;">출처: <a href="https://noboribetsu-spa.jp/" style="color: #0f766e;" target="_blank">登別観光協会</a>, <a href="https://www.laketoya.com/" style="color: #0f766e;" target="_blank">洞爺湖観光情報</a>.</p>
+
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">눈길 온천에서 부모님이 미끄러지지 않게 — 실내화·보온·계단</h2>
+<ul style="margin: 0 0 16px 0; padding-left: 20px;">
+<li style="margin: 0 0 8px 0;">탈의실과 욕장 사이가 미끄러워요. 미끄럼 방지 실내화를 신고, 욕실 밖에서는 반드시 신발을 신고 다니세요.</li>
+<li style="margin: 0 0 8px 0;">노천탕에서 나올 때는 머리를 수건으로 감싸고 바로 실내로 들어오세요. 홋카이도 겨울은 젖은 머리로 밖에 있으면 금세 춥습니다.</li>
+<li style="margin: 0 0 8px 0;">한 번에 10분을 넘기지 마시고, 중간에 물을 한 잔 드리세요.</li>
+<li style="margin: 0 0 8px 0;">계단이나 단차가 있는 숙소는 체크인할 때 ‘대욕장과 가까운 방’으로 부탁해 두세요. 특히 호텔 마호로바와 도야 서팰리스는 대욕장에 계단·단차가 있어요.</li>
+<li style="margin: 0 0 8px 0;">숙소 셔틀과 시내버스는 마지막 시간이 정해져 있어요. 도착하자마자 프런트에 물어보시면 마음이 놓입니다.</li>
+<li style="margin: 0 0 8px 0;">눈이 쌓인 온천 거리는 보도가 얼어 있어요. 아이젠을 챙기시고, 눈이 많이 온 날에는 택시를 이용하세요.</li>
+</ul>
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">부모님과 홋카이도, 지치지 않게 하루를 나누는 세 가지</h2>
+<p style="margin: 0 0 14px 0;"><b>① 삿포로발 버스는 오후 1시대라 오전을 여유 있게 쓰세요.</b> 호텔 마호로바·노노카제·도야 서팰리스 송영버스가 모두 13시 안팎에 출발해요. 아침에 무리해서 관광지를 돈 뒤 버스를 타기보다, 숙소 근처에서 아침을 먹고 짐을 정리한 뒤 느긋하게 승차하시면 하루가 덜 지쳐요.</p>
+<p style="margin: 0 0 14px 0;"><b>② 도착한 날은 체크인 전 대욕장부터 쓰고, 온천은 저녁·아침으로 나누세요.</b> 第一滝本館은 체크인 전에도 대욕장과 수영장을 무료로 쓸 수 있고 짐은 프런트에 맡겨요. 온천은 한 번에 오래 앉아 있기보다 10분씩 두세 번 나눠 들어가고, 사이에는 로비나 객실에서 물을 마시며 쉬는 게 좋아요.</p>
+<p style="margin: 0 0 14px 0;"><b>③ 눈길을 위한 신발과 손 난로는 첫날부터 꺼내 두세요.</b> 온천 거리 보도는 눈과 얼음이 섞여 있어 미끄럼 방지 아이젠과 장갑이 꼭 필요해요. 객실 냉장고에 물을 채우고, 편의점에서 따뜻한 음료나 간식을 사 두면 밤에 밖에 나가지 않아도 돼요. 발이 시리면 다음 날 걷는 힘이 금세 떨어지니, 여분 양말과 발 핫팩을 가방에 넣어 두시면 좋습니다.</p>
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">부모님과 홋카이도 온천, 자주 묻는 질문 네 가지</h2>
+<p style="font-weight: 700; margin: 0 0 6px 0;">삿포로에서 당일치기로 다녀올 수 있나요?</p>
+<p style="margin: 0 0 16px 0;">가능하지만 겨울에는 눈길이라 기차와 버스를 갈아타느라 시간이 많이 걸려요. 온천을 두 번 들어가고 저녁을 드시려면 1박을 권합니다. 굳이 하루로 잡으시면 第一滝本館처럼 역에서 가까운 곳을 고르고 11시 전에 출발하세요.</p>
+<p style="font-weight: 700; margin: 0 0 6px 0;">부모님과 갈 때 계단이 가장 적은 곳은 어디인가요?</p>
+<p style="margin: 0 0 16px 0;">문서로 확인되는 곳은 第一滝本館(휠체어용 엘리베이터, 장애인 화장실 2곳)과 노노카제 리조트(클럽관 1층 배리어프리 트윈 1실)예요. 호텔 마호로바와 도야 서팰리스는 대욕장에 계단이나 단차가 있다고 안내하니 예약 전에 프런트에 동선을 물어보시면 좋습니다.</p>
+<p style="font-weight: 700; margin: 0 0 6px 0;">1월에 가는데 문을 닫는 시설이 있나요?</p>
+<p style="margin: 0 0 16px 0;">도야 서팰리스의 실내 수영장 Water Land가 2027년 1월 18일~2월 28일 정비로 문을 닫아요. 대욕장은 정상 운영합니다. 第一滝本館의 4월 전관 휴관은 겨울 일정과 상관없어요.</p>
+<p style="font-weight: 700; margin: 0 0 6px 0;">온천에 들어가기 어려운 부모님은 료칸에서 뭘 하면 좋나요?</p>
+<p style="margin: 0 0 16px 0;">노보리벳쓰는 지옥곡 유보도와 오니비의 길이 무료여서 저녁 산책으로 괜찮아요. 도야코는 호숫가 산책로와 일루미네이션 터널이 있어요. 숙소 안에서는 객실에서 호수·산을 바라보며 쉬고, 대욕장이 어려우면 객실 욕조나 족욕 공간이 있는지 프런트에 물어보세요.</p>
+
+<h2 style="color: #134e4a; font-size: 23px; line-height: 1.5; margin: 34px 0 14px 0;">홋카이도 온천 가방에 넣어 둘 세 가지 준비물</h2>
+<p style="margin: 0 0 16px 0;">짐을 줄이면서도 있으면 편한 것들만 골랐어요. 가격은 2026년 12월 18일에 확인한 값이고, 바뀔 수 있습니다.</p>
+<ul style="margin: 0 0 20px 0; padding-left: 20px;">
+<li style="margin: 0 0 14px 0;">XtremeX 아이젠(19피크 체인). 얼어붙은 온천 거리와 지옥곡 유보도를 걸을 때 신발에 끼워요. 18,000원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=8471302534&amp;itemId=24509911225&amp;vendorItemId=91522845615&amp;traceid=V0-153-5d51fc3915efa570&amp;clickBeacon=1aa49340-fad4-11f1-99f8-151c44d7a858%7E3&amp;requestid=20261218201351159041689783&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" rel="sponsored nofollow noopener" style="background: #f0f3f1; border-radius: 8px; border: 1px solid #cfd8d4; color: #134e4a; display: inline-block; font-size: 15px; font-weight: 700; margin-top: 8px; min-height: 44px; padding: 12px 20px; text-decoration: none;" target="_blank">상품 보러 가기</a></li>
+<li style="margin: 0 0 14px 0;">겨울 스마트폰 터치 기모 방한장갑. 사진을 찍고 버스를 잡을 때 손이 시리지 않아요. 6,490원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=9793886458&amp;itemId=29323947223&amp;vendorItemId=96238396787&amp;traceid=V0-153-c0329f0653c5a175&amp;requestid=20261218201352917060327358&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=2" rel="sponsored nofollow noopener" style="background: #f0f3f1; border-radius: 8px; border: 1px solid #cfd8d4; color: #134e4a; display: inline-block; font-size: 15px; font-weight: 700; margin-top: 8px; min-height: 44px; padding: 12px 20px; text-decoration: none;" target="_blank">상품 보러 가기</a></li>
+<li style="margin: 0 0 14px 0;">대용량 스텐 보온 보냉병. 기차와 버스 안에서 따뜻한 물을 마시기 좋아요. 26,850원<br /><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5741773&amp;pageKey=7899289271&amp;itemId=21644823403&amp;vendorItemId=88695627536&amp;traceid=V0-153-bda501c5e901a3a6&amp;requestid=20261218201351608240807357&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=1" rel="sponsored nofollow noopener" style="background: #f0f3f1; border-radius: 8px; border: 1px solid #cfd8d4; color: #134e4a; display: inline-block; font-size: 15px; font-weight: 700; margin-top: 8px; min-height: 44px; padding: 12px 20px; text-decoration: none;" target="_blank">상품 보러 가기</a></li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 26px 0;">
+<a href="https://www.agoda.com/partners/partnersearch.aspx?cid=1982147&amp;pcs=1&amp;hl=ko-kr&amp;txtsearch=Hokkaido+Onsen" rel="sponsored nofollow noopener" style="background: #0f766e; border-radius: 10px; color: white; display: inline-block; font-size: 17px; font-weight: 700; min-height: 48px; padding: 14px 22px; text-decoration: none;" target="_blank">홋카이도 온천 숙소 보기</a>
+<a href="https://www.trip.com/hotels/list?Allianceid=5735213&amp;sid=338665097&amp;keyword=Hokkaido+Onsen" rel="sponsored nofollow noopener" style="background: #c9502f; border-radius: 10px; color: white; display: inline-block; font-size: 17px; font-weight: 700; min-height: 48px; padding: 14px 22px; text-decoration: none;" target="_blank">날짜 넣고 비교하기</a>
+</div>
+
+<p style="margin: 0 0 6px 0;">이 글은 2026년 12월 29일에 각 숙소와 JR홋카이도, 道南バス, 기상청, 지자체 공식 안내를 다시 확인해 정리했습니다. 시설과 운행 시간은 바뀔 수 있으니 예약 전에 한 번 더 확인해 보세요.</p>
+<p style="color: #666666; font-size: 15px; margin: 0;">계단 수나 방 배치는 숙소마다 다릅니다. 전화로 ‘어르신 두 분이 간다’고 말씀하시면 대개 가장 편한 방으로 안내해 줍니다.</p>
+
+</div>
+<div style="margin:28px 0 8px;padding:18px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;">
+  <p style="margin:0 0 10px;font-size:17px;font-weight:700;color:#0f172a;">함께 살펴보면 좋은 같은 지역·주제 글</p>
+  <ul style="margin:0;padding-left:20px;line-height:1.75;font-size:15px;">
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/blog-post_27.html" style="color:#0f766e;text-decoration:underline;">닛코·기누가와·유모토 온천 겨울 숙소, 역 셔틀과 계단·노천탕부터 따져 보세요</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 도쿄 근교 온천, 계단 적은 하코네·이토·아타미 숙소 네 곳</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_0866816671.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 가나자와·가가 온천 겨울 숙소 네 곳</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/blog-post.html" style="color:#0f766e;text-decoration:underline;">눈 내리는 긴잔 온천과 자오 온천, 부모님 모시기 좋은 야마가타 겨울 숙소</a></li>
+    <li><a href="https://nihonstaynotes.blogspot.com/2026/12/5060_01384180187.html" style="color:#0f766e;text-decoration:underline;">5060 부모님과 겨울 시즈오카·이즈 온천, 슈젠지·도이·시모다·아타가와 숙소 네 곳</a></li>
+  </ul>
+</div>
