@@ -28,7 +28,8 @@
     window.gtag('event', 'affiliate_click', {
       partner: partnerFromUrl(url),
       link_url: url,
-      page_path: window.location.pathname
+      page_path: window.location.pathname,
+      transport_type: 'beacon'
     });
   }
 
