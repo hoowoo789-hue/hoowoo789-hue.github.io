@@ -107,3 +107,53 @@
   document.addEventListener('click', onClick);
   sync();
 })();
+
+/* 내부 가이드 클릭 추적 (GA4: guide_click) — 홈 직행 카드(.quick-pick), 글 목록(.post-card a),
+ * 관련 가이드(.related-guide a)에서 같은 사이트(http/https) 내부 글로 이동하는 클릭만 보낸다.
+ * 제휴 링크(rel 에 sponsored 포함)는 affiliate_click 이 담당하므로 건너뛴다.
+ */
+(function () {
+  'use strict';
+
+  function guideLocation(anchor) {
+    if (!anchor.closest) return null;
+    if (anchor.closest('.quick-pick')) return 'quick_pick';
+    if (anchor.closest('.post-card')) return 'post_card';
+    if (anchor.closest('.related-guide')) return 'related_guide';
+    return null;
+  }
+
+  function trackGuide(event) {
+    if (typeof window.gtag !== 'function') return;
+    var node = event.target;
+    var anchor = null;
+    while (node && node !== document) {
+      if (node.tagName === 'A' && node.getAttribute) {
+        anchor = node;
+        break;
+      }
+      node = node.parentNode;
+    }
+    if (!anchor) return;
+    var rel = (anchor.getAttribute('rel') || '').toLowerCase();
+    if (rel.indexOf('sponsored') !== -1) return;
+    var location = guideLocation(anchor);
+    if (!location) return;
+    var url;
+    try {
+      url = new URL(anchor.href, window.location.href);
+    } catch (e) {
+      return;
+    }
+    if ((url.protocol !== 'http:' && url.protocol !== 'https:') || url.host !== window.location.host) return;
+    window.gtag('event', 'guide_click', {
+      location: location,
+      link_path: url.pathname,
+      from_path: window.location.pathname,
+      transport_type: 'beacon'
+    });
+  }
+
+  document.addEventListener('click', trackGuide);
+  document.addEventListener('auxclick', trackGuide);
+})();
