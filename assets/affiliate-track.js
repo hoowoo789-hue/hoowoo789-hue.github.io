@@ -157,3 +157,156 @@
   document.addEventListener('click', trackGuide);
   document.addEventListener('auxclick', trackGuide);
 })();
+
+/* 목차 클릭 추적 (GA4: toc_click) — nav.toc-box 안 앵커를 누르면 이동 대상 id를 보낸다.
+ * 2027-01-01 체류시간 강화 시범: 목차에서 어느 절이 많이 눌리는지 확인용.
+ */
+(function () {
+  'use strict';
+
+  function findAnchor(node) {
+    while (node && node !== document) {
+      if (node.nodeType === 1 && node.tagName === 'A') return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function trackToc(event) {
+    var anchor = findAnchor(event.target);
+    if (!anchor || !anchor.closest || !anchor.closest('.toc-box')) return;
+    if (typeof window.gtag !== 'function') return;
+    var href = anchor.getAttribute('href') || '';
+    var targetId = href.charAt(0) === '#' ? href.slice(1) : '';
+    window.gtag('event', 'toc_click', {
+      target_id: targetId,
+      from_path: window.location.pathname,
+      transport_type: 'beacon'
+    });
+  }
+
+  document.addEventListener('click', trackToc);
+})();
+
+/* 가족 공유 / 3줄 요약 복사 (GA4: share_click) — [data-share-copy] 버튼.
+ * 모바일 등 navigator.share 지원 환경은 네이티브 공유(취소 AbortError는 조용히 종료),
+ * 데스크톱·미지원 환경은 클립보드 복사(실패 시 textarea + execCommand 폴백) 후
+ * 같은 .share-box 안의 .share-status에 4초간 완료 문구를 보여준다.
+ */
+(function () {
+  'use strict';
+
+  var MSG_KO = '복사됐어요! 가족 카톡방에 붙여넣기 하세요.';
+  var MSG_EN = 'Copied! Paste it into your family chat.';
+  var MSG_FAIL_KO = '복사가 안 됐어요. 내용을 길게 눌러 직접 복사해 주세요.';
+  var MSG_FAIL_EN = 'Could not copy. Press and hold the text to copy it.';
+
+  function isEnglish() {
+    return (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  }
+
+  function canonicalUrl() {
+    var link = document.querySelector('link[rel="canonical"]');
+    if (link && link.href) return link.href;
+    return window.location.href.split('#')[0];
+  }
+
+  function shareText(btn) {
+    var text = btn.getAttribute('data-share-text');
+    if (text) return text;
+    return document.title + '\n' + canonicalUrl();
+  }
+
+  function statusNode(btn) {
+    var box = btn.closest ? btn.closest('.share-box') : null;
+    if (!box) return null;
+    return box.querySelector('.share-status');
+  }
+
+  function showStatus(btn, message) {
+    var node = statusNode(btn);
+    if (!node) return;
+    node.textContent = message;
+    if (node._shareTimer) window.clearTimeout(node._shareTimer);
+    node._shareTimer = window.setTimeout(function () { node.textContent = ''; }, 4000);
+  }
+
+  function trackShare(method) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', 'share_click', {
+      method: method,
+      page_path: window.location.pathname,
+      transport_type: 'beacon'
+    });
+  }
+
+  function fallbackCopy(fullText) {
+    var area = document.createElement('textarea');
+    area.value = fullText;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-1000px';
+    area.style.left = '-1000px';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.focus();
+    area.select();
+    var ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch (e) {
+      ok = false;
+    }
+    document.body.removeChild(area);
+    return ok;
+  }
+
+  function copyText(btn, fullText) {
+    var done = isEnglish() ? MSG_EN : MSG_KO;
+    var fail = isEnglish() ? MSG_FAIL_EN : MSG_FAIL_KO;
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(fullText).then(function () {
+        trackShare('clipboard');
+        showStatus(btn, done);
+      }, function () {
+        if (fallbackCopy(fullText)) {
+          trackShare('clipboard');
+          showStatus(btn, done);
+        } else {
+          showStatus(btn, fail);
+        }
+      });
+    } else if (fallbackCopy(fullText)) {
+      trackShare('clipboard');
+      showStatus(btn, done);
+    } else {
+      showStatus(btn, fail);
+    }
+  }
+
+  function findShareButton(node) {
+    while (node && node !== document) {
+      if (node.nodeType === 1 && node.hasAttribute && node.hasAttribute('data-share-copy')) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  document.addEventListener('click', function (event) {
+    var btn = findShareButton(event.target);
+    if (!btn) return;
+    event.preventDefault();
+    var text = shareText(btn);
+    var url = canonicalUrl();
+    if (typeof navigator.share === 'function') {
+      navigator.share({ title: document.title, text: text, url: url }).then(function () {
+        trackShare('web_share');
+      }, function (err) {
+        if (err && err.name === 'AbortError') return;
+        copyText(btn, text);
+      });
+    } else {
+      copyText(btn, text);
+    }
+  });
+})();

@@ -757,3 +757,179 @@ footer.site-footer {
     height: 150px;
   }
 }
+
+/* ===== 2027-01-01: 체류·공유 강화 시범 — 콤팩트 목차(.toc-box) / 가족 공유 박스(.share-box) / 접이식 FAQ(details.faq-item) ===== */
+h2[id] {
+  scroll-margin-top: 14px;
+}
+
+nav.toc-box {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px 8px;
+  margin: 4px 0 22px;
+}
+
+nav.toc-box .toc-title {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+nav.toc-box ol {
+  margin: 0;
+  padding-left: 1.4em;
+  list-style: decimal;
+}
+
+nav.toc-box li {
+  margin: 0;
+  padding: 0;
+  line-height: 1.45;
+}
+
+nav.toc-box a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text);
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+nav.toc-box a:hover,
+nav.toc-box a:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+nav.toc-box a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.share-box {
+  background: var(--card);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 16px 0 22px;
+}
+
+.share-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 1.0625rem; /* 17px */
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.share-btn:hover,
+.share-btn:focus-visible {
+  background: #ccfbf1;
+}
+
+.share-btn:focus-visible {
+  outline: 3px solid #1c1917;
+  outline-offset: 2px;
+}
+
+.share-status {
+  display: block;
+  min-height: 1.5em;
+  margin-top: 6px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--accent);
+  text-align: center;
+}
+
+/* 접이식 FAQ — 기존 <div class="faq-item">(다른 글) 스타일은 그대로 두고 details만 따로 지정 */
+details.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0;
+  margin: 10px 0;
+  background: var(--card);
+}
+
+details.faq-item > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 16px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 1.0625rem; /* 17px */
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text);
+  touch-action: manipulation;
+}
+
+details.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.faq-item > summary::marker {
+  content: "";
+}
+
+details.faq-item > summary h3 {
+  margin: 0;
+  font-size: 1.0625rem; /* 17px */
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+details.faq-item > summary::after {
+  content: "\25BE";
+  flex: 0 0 auto;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--accent);
+  transition: transform 0.15s ease;
+}
+
+details.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+
+details.faq-item > summary:hover {
+  background: var(--accent-soft);
+  border-radius: 10px;
+}
+
+details.faq-item > summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+  border-radius: 10px;
+}
+
+details.faq-item > p {
+  margin: 0;
+  padding: 2px 16px 16px;
+  line-height: 1.75;
+}
