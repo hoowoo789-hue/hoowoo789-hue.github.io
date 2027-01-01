@@ -205,6 +205,16 @@
     return (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   }
 
+  /* 데스크톱 Chrome도 navigator.share가 있지만 공유 대상이 없으면 AbortError로 끝난다.
+   * 터치 기기(모바일·태블릿)에서만 네이티브 공유를 쓰고, 데스크톱은 클립보드 복사로 바로 간다.
+   */
+  function prefersNativeShare() {
+    if (typeof navigator.share !== 'function') return false;
+    var ua = navigator.userAgent || '';
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true;
+    return ('ontouchstart' in window) && navigator.maxTouchPoints > 0;
+  }
+
   function canonicalUrl() {
     var link = document.querySelector('link[rel="canonical"]');
     if (link && link.href) return link.href;
@@ -298,7 +308,7 @@
     event.preventDefault();
     var text = shareText(btn);
     var url = canonicalUrl();
-    if (typeof navigator.share === 'function') {
+    if (prefersNativeShare()) {
       navigator.share({ title: document.title, text: text, url: url }).then(function () {
         trackShare('web_share');
       }, function (err) {
